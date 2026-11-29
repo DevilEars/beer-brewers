@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+<defs><pattern id="hatch" width="2.2" height="2.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2.2" height="2.2" fill="#eef1f4"/><line x1="0" y1="0" x2="0" y2="2.2" stroke="#8a96a3" stroke-width="0.35"/></pattern></defs>
+<rect width="420" height="297" fill="#ffffff"/>
+<rect x="10" y="10" width="400" height="277" fill="none" stroke="#1d2733" stroke-width="0.7"/>
+<line x1="60.0" y1="10" x2="60.0" y2="14" stroke="#1d2733" stroke-width="0.3"/><line x1="60.0" y1="283" x2="60.0" y2="287" stroke="#1d2733" stroke-width="0.3"/>
+<line x1="110.0" y1="10" x2="110.0" y2="14" stroke="#1d2733" stroke-width="0.3"/><line x1="110.0" y1="283" x2="110.0" y2="287" stroke="#1d2733" stroke-width="0.3"/>
+<line x1="160.0" y1="10" x2="160.0" y2="14" stroke="#1d2733" stroke-width="0.3"/><line x1="160.0" y1="283" x2="160.0" y2="287" stroke="#1d2733" stroke-width="0.3"/>
+<line x1="210.0" y1="10" x2="210.0" y2="14" stroke="#1d2733" stroke-width="0.3"/><line x1="210.0" y1="283" x2="210.0" y2="287" stroke="#1d2733" stroke-width="0.3"/>
+<line x1="260.0" y1="10" x2="260.0" y2="14" stroke="#1d2733" stroke-width="0.3"/><line x1="260.0" y1="283" x2="260.0" y2="287" stroke="#1d2733" stroke-width="0.3"/>
+<line x1="310.0" y1="10" x2="310.0" y2="14" stroke="#1d2733" stroke-width="0.3"/><line x1="310.0" y1="283" x2="310.0" y2="287" stroke="#1d2733" stroke-width="0.3"/>
+<line x1="360.0" y1="10" x2="360.0" y2="14" stroke="#1d2733" stroke-width="0.3"/><line x1="360.0" y1="283" x2="360.0" y2="287" stroke="#1d2733" stroke-width="0.3"/>
+<path d="M 206.49,139.16 L 207.12,139.03 L 207.74,138.82 L 208.32,138.54 L 208.86,138.18 L 209.35,137.75 L 209.78,137.26 L 210.14,136.72 L 210.42,136.14 L 210.63,135.52 L 210.76,134.89 L 210.80,134.24 L 210.80,44.96 L 210.76,44.31 L 210.63,43.68 L 210.42,43.06 L 210.14,42.48 L 209.78,41.94 L 209.35,41.45 L 208.86,41.02 L 208.32,40.66 L 207.74,40.38 L 207.12,40.17 L 206.49,40.04 L 205.84,40.00 L 66.96,40.00 L 66.31,40.04 L 65.68,40.17 L 65.06,40.38 L 64.48,40.66 L 63.94,41.02 L 63.45,41.45 L 63.02,41.94 L 62.66,42.48 L 62.38,43.06 L 62.17,43.68 L 62.04,44.31 L 62.00,44.96 L 62.00,134.24 L 62.04,134.89 L 62.17,135.52 L 62.38,136.14 L 62.66,136.72 L 63.02,137.26 L 63.45,137.75 L 63.94,138.18 L 64.48,138.54 L 65.06,138.82 L 65.68,139.03 L 66.31,139.16 L 66.96,139.20 L 205.84,139.20 Z" fill="#f3f5f7" fill-rule="evenodd" stroke="#1d2733" stroke-width="0.6" stroke-linejoin="round"/>
+<rect x="68.20" y="49.30" width="62.00" height="21.70" rx="0" fill="#e2e6ea" stroke="#1d2733" stroke-width="0.35"/>
+<rect x="71.92" y="43.10" width="22.32" height="27.90" rx="0" fill="#ffffff" stroke="#1d2733" stroke-width="0.35"/>
+<rect x="96.72" y="58.60" width="31.00" height="7.44" rx="0" fill="#f1e2b8" stroke="#1d2733" stroke-width="0.35"/>
+<rect x="64.48" y="74.72" width="15.50" height="35.96" rx="0" fill="#2b2f33" stroke="#1d2733" stroke-width="0.35"/>
+<rect x="139.50" y="72.24" width="62.00" height="49.60" rx="0" fill="#d7eadf" stroke="#1d2733" stroke-width="0.35"/>
+<rect x="145.70" y="81.54" width="23.56" height="14.26" rx="0" fill="#2b2f33" stroke="#1d2733" stroke-width="0.35"/>
+<rect x="173.60" y="84.33" width="11.78" height="9.61" rx="0" fill="#3d6fb6" stroke="#1d2733" stroke-width="0.35"/>
+<rect x="170.50" y="99.52" width="24.18" height="19.22" rx="0" fill="#33478f" stroke="#1d2733" stroke-width="0.35"/>
+<rect x="142.60" y="113.78" width="18.60" height="4.96" rx="0" fill="#57a773" stroke="#1d2733" stroke-width="0.35"/>
+<rect x="189.10" y="79.06" width="4.96" height="13.64" rx="0" fill="#2b2f33" stroke="#1d2733" stroke-width="0.35"/>
+<circle cx="112.22" cy="53.02" r="2.60" fill="#ffffff" stroke="#1f5fae" stroke-width="0.3"/>
+<text x="112.22" y="54.02" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.7" font-weight="600" fill="#1f5fae" text-anchor="middle">1</text>
+<circle cx="83.08" cy="57.05" r="2.60" fill="#ffffff" stroke="#1f5fae" stroke-width="0.3"/>
+<text x="83.08" y="58.05" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.7" font-weight="600" fill="#1f5fae" text-anchor="middle">2</text>
+<circle cx="112.22" cy="62.32" r="2.60" fill="#ffffff" stroke="#1f5fae" stroke-width="0.3"/>
+<text x="112.22" y="63.32" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.7" font-weight="600" fill="#1f5fae" text-anchor="middle">3</text>
+<circle cx="72.23" cy="92.70" r="2.60" fill="#ffffff" stroke="#1f5fae" stroke-width="0.3"/>
+<text x="72.23" y="93.70" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.7" font-weight="600" fill="#1f5fae" text-anchor="middle">4</text>
+<circle cx="155.00" cy="78.44" r="2.60" fill="#ffffff" stroke="#1f5fae" stroke-width="0.3"/>
+<text x="155.00" y="79.44" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.7" font-weight="600" fill="#1f5fae" text-anchor="middle">5</text>
+<circle cx="157.48" cy="88.67" r="2.60" fill="#ffffff" stroke="#1f5fae" stroke-width="0.3"/>
+<text x="157.48" y="89.67" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.7" font-weight="600" fill="#1f5fae" text-anchor="middle">6</text>
+<circle cx="179.49" cy="89.13" r="2.60" fill="#ffffff" stroke="#1f5fae" stroke-width="0.3"/>
+<text x="179.49" y="90.13" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.7" font-weight="600" fill="#1f5fae" text-anchor="middle">7</text>
+<circle cx="182.59" cy="109.13" r="2.60" fill="#ffffff" stroke="#1f5fae" stroke-width="0.3"/>
+<text x="182.59" y="110.13" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.7" font-weight="600" fill="#1f5fae" text-anchor="middle">8</text>
+<circle cx="151.90" cy="116.26" r="2.60" fill="#ffffff" stroke="#1f5fae" stroke-width="0.3"/>
+<text x="151.90" y="117.26" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.7" font-weight="600" fill="#1f5fae" text-anchor="middle">9</text>
+<circle cx="191.58" cy="85.88" r="2.60" fill="#ffffff" stroke="#1f5fae" stroke-width="0.3"/>
+<text x="191.58" y="86.88" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.7" font-weight="600" fill="#1f5fae" text-anchor="middle">10</text>
+<rect x="35.96" y="58.60" width="26.04" height="62.00" rx="0" fill="#3a3f44" stroke="#1d2733" stroke-width="0.35"/>
+<line x1="35.96" y1="118.12" x2="57.04" y2="118.12" stroke="#9aa3ac" stroke-width="0.18"/>
+<line x1="35.96" y1="111.92" x2="57.04" y2="111.92" stroke="#9aa3ac" stroke-width="0.18"/>
+<line x1="35.96" y1="105.72" x2="57.04" y2="105.72" stroke="#9aa3ac" stroke-width="0.18"/>
+<line x1="35.96" y1="99.52" x2="57.04" y2="99.52" stroke="#9aa3ac" stroke-width="0.18"/>
+<line x1="35.96" y1="93.32" x2="57.04" y2="93.32" stroke="#9aa3ac" stroke-width="0.18"/>
+<line x1="35.96" y1="87.12" x2="57.04" y2="87.12" stroke="#9aa3ac" stroke-width="0.18"/>
+<line x1="35.96" y1="80.92" x2="57.04" y2="80.92" stroke="#9aa3ac" stroke-width="0.18"/>
+<line x1="35.96" y1="74.72" x2="57.04" y2="74.72" stroke="#9aa3ac" stroke-width="0.18"/>
+<line x1="35.96" y1="68.52" x2="57.04" y2="68.52" stroke="#9aa3ac" stroke-width="0.18"/>
+<line x1="35.96" y1="62.32" x2="57.04" y2="62.32" stroke="#9aa3ac" stroke-width="0.18"/>
+<text x="46.50" y="55.86" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.4" font-weight="400" fill="#1d2733" text-anchor="middle">KHS-1B heatsink</text>
+<text x="46.50" y="58.36" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.0" font-weight="400" fill="#1d2733" text-anchor="start"></text>
+<rect x="79.36" y="139.20" width="14.88" height="3.72" rx="0" fill="#3a3f44" stroke="#1d2733" stroke-width="0.35"/>
+<rect x="79.98" y="142.92" width="13.64" height="7.44" rx="0" fill="#55595e" stroke="#1d2733" stroke-width="0.35"/>
+<rect x="82.46" y="150.36" width="8.68" height="4.96" rx="0" fill="#55595e" stroke="#1d2733" stroke-width="0.35"/>
+<line x1="86.80" y1="133.20" x2="86.80" y2="154.60" stroke="#7d8794" stroke-width="0.18" stroke-dasharray="6 1.2 1 1.2"/>
+<text x="86.80" y="159.32" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.8" font-weight="600" fill="#1d2733" text-anchor="middle">G1</text>
+<rect x="110.36" y="139.20" width="14.88" height="3.72" rx="0" fill="#3a3f44" stroke="#1d2733" stroke-width="0.35"/>
+<rect x="110.98" y="142.92" width="13.64" height="7.44" rx="0" fill="#55595e" stroke="#1d2733" stroke-width="0.35"/>
+<rect x="113.46" y="150.36" width="8.68" height="4.96" rx="0" fill="#55595e" stroke="#1d2733" stroke-width="0.35"/>
+<line x1="117.80" y1="133.20" x2="117.80" y2="154.60" stroke="#7d8794" stroke-width="0.18" stroke-dasharray="6 1.2 1 1.2"/>
+<text x="117.80" y="159.32" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.8" font-weight="600" fill="#1d2733" text-anchor="middle">G2</text>
+<rect x="141.36" y="139.20" width="14.88" height="3.72" rx="0" fill="#3a3f44" stroke="#1d2733" stroke-width="0.35"/>
+<rect x="141.98" y="142.92" width="13.64" height="7.44" rx="0" fill="#55595e" stroke="#1d2733" stroke-width="0.35"/>
+<rect x="144.46" y="150.36" width="8.68" height="4.96" rx="0" fill="#55595e" stroke="#1d2733" stroke-width="0.35"/>
+<line x1="148.80" y1="133.20" x2="148.80" y2="154.60" stroke="#7d8794" stroke-width="0.18" stroke-dasharray="6 1.2 1 1.2"/>
+<text x="148.80" y="159.32" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.8" font-weight="600" fill="#1d2733" text-anchor="middle">G3</text>
+<rect x="181.66" y="139.20" width="14.88" height="3.72" rx="0" fill="#3a3f44" stroke="#1d2733" stroke-width="0.35"/>
+<rect x="182.28" y="142.92" width="13.64" height="7.44" rx="0" fill="#55595e" stroke="#1d2733" stroke-width="0.35"/>
+<rect x="184.76" y="150.36" width="8.68" height="4.96" rx="0" fill="#55595e" stroke="#1d2733" stroke-width="0.35"/>
+<line x1="189.10" y1="133.20" x2="189.10" y2="154.60" stroke="#7d8794" stroke-width="0.18" stroke-dasharray="6 1.2 1 1.2"/>
+<text x="189.10" y="159.32" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.8" font-weight="600" fill="#1d2733" text-anchor="middle">G4</text>
+<line x1="62.00" y1="38.80" x2="62.00" y2="22.50" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="210.80" y1="38.80" x2="210.80" y2="22.50" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="62.00" y1="24.00" x2="210.80" y2="24.00" stroke="#1f5fae" stroke-width="0.18"/>
+<path d="M 62.00,24.00 L 64.60,23.10 L 64.60,24.90 Z" fill="#1f5fae"/>
+<path d="M 210.80,24.00 L 208.20,24.90 L 208.20,23.10 Z" fill="#1f5fae"/>
+<text x="136.40" y="22.80" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#1f5fae" text-anchor="middle">240</text>
+<line x1="212.00" y1="40.00" x2="226.30" y2="40.00" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="212.00" y1="139.20" x2="226.30" y2="139.20" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="224.80" y1="40.00" x2="224.80" y2="139.20" stroke="#1f5fae" stroke-width="0.18"/>
+<path d="M 224.80,40.00 L 225.70,42.60 L 223.90,42.60 Z" fill="#1f5fae"/>
+<path d="M 224.80,139.20 L 223.90,136.60 L 225.70,136.60 Z" fill="#1f5fae"/>
+<text x="228.20" y="89.60" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#1f5fae" text-anchor="middle" transform="rotate(-90 228.20 89.60)">160</text>
+<line x1="62.00" y1="147.40" x2="62.00" y2="166.70" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="86.80" y1="147.40" x2="86.80" y2="166.70" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="62.00" y1="165.20" x2="86.80" y2="165.20" stroke="#1f5fae" stroke-width="0.18"/>
+<path d="M 62.00,165.20 L 64.60,164.30 L 64.60,166.10 Z" fill="#1f5fae"/>
+<path d="M 86.80,165.20 L 84.20,166.10 L 84.20,164.30 Z" fill="#1f5fae"/>
+<text x="74.40" y="169.20" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#1f5fae" text-anchor="middle">40</text>
+<line x1="86.80" y1="147.40" x2="86.80" y2="166.70" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="117.80" y1="147.40" x2="117.80" y2="166.70" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="86.80" y1="165.20" x2="117.80" y2="165.20" stroke="#1f5fae" stroke-width="0.18"/>
+<path d="M 86.80,165.20 L 89.40,164.30 L 89.40,166.10 Z" fill="#1f5fae"/>
+<path d="M 117.80,165.20 L 115.20,166.10 L 115.20,164.30 Z" fill="#1f5fae"/>
+<text x="102.30" y="169.20" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#1f5fae" text-anchor="middle">50</text>
+<line x1="117.80" y1="147.40" x2="117.80" y2="166.70" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="148.80" y1="147.40" x2="148.80" y2="166.70" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="117.80" y1="165.20" x2="148.80" y2="165.20" stroke="#1f5fae" stroke-width="0.18"/>
+<path d="M 117.80,165.20 L 120.40,164.30 L 120.40,166.10 Z" fill="#1f5fae"/>
+<path d="M 148.80,165.20 L 146.20,166.10 L 146.20,164.30 Z" fill="#1f5fae"/>
+<text x="133.30" y="169.20" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#1f5fae" text-anchor="middle">50</text>
+<line x1="148.80" y1="147.40" x2="148.80" y2="166.70" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="189.10" y1="147.40" x2="189.10" y2="166.70" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="148.80" y1="165.20" x2="189.10" y2="165.20" stroke="#1f5fae" stroke-width="0.18"/>
+<path d="M 148.80,165.20 L 151.40,164.30 L 151.40,166.10 Z" fill="#1f5fae"/>
+<path d="M 189.10,165.20 L 186.50,166.10 L 186.50,164.30 Z" fill="#1f5fae"/>
+<text x="168.95" y="169.20" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#1f5fae" text-anchor="middle">65</text>
+<text x="136.40" y="181.20" font-family="IBM Plex Sans, Inter, sans-serif" font-size="4.2" font-weight="600" fill="#1d2733" text-anchor="middle">PLAN — INTERNAL LAYOUT</text>
+<text x="136.40" y="185.80" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.6" font-weight="400" fill="#5b6673" text-anchor="middle">lid removed  ·  bottom face (glands) at front  ·  M20 glands, ℄ 22 above base</text>
+<line x1="135.16" y1="42.48" x2="135.16" y2="126.80" stroke="#b3261e" stroke-width="0.3" stroke-dasharray="3 1.5"/>
+<text x="133.92" y="45.58" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.4" font-weight="600" fill="#b3261e" text-anchor="end">MAINS WIRING</text>
+<text x="136.40" y="45.58" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.4" font-weight="600" fill="#1f7a4d" text-anchor="start">CONTROL PCB (own mains / LV zones)</text>
+<text x="300.00" y="24.00" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.2" font-weight="600" fill="#1d2733" text-anchor="start">PARTS IN ENCLOSURE</text>
+<circle cx="302.50" cy="28.90" r="2.40" fill="#ffffff" stroke="#1f5fae" stroke-width="0.25"/>
+<text x="302.50" y="29.90" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.5" font-weight="600" fill="#1f5fae" text-anchor="middle">1</text>
+<text x="307.00" y="30.00" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.8" font-weight="400" fill="#1d2733" text-anchor="start">DIN rail 100 mm</text>
+<circle cx="302.50" cy="34.10" r="2.40" fill="#ffffff" stroke="#1f5fae" stroke-width="0.25"/>
+<text x="302.50" y="35.10" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.5" font-weight="600" fill="#1f5fae" text-anchor="middle">2</text>
+<text x="307.00" y="35.20" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.8" font-weight="400" fill="#1d2733" text-anchor="start">2P MCB 16 A C (isolator)</text>
+<circle cx="302.50" cy="39.30" r="2.40" fill="#ffffff" stroke="#1f5fae" stroke-width="0.25"/>
+<text x="302.50" y="40.30" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.5" font-weight="600" fill="#1f5fae" text-anchor="middle">3</text>
+<text x="307.00" y="40.40" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.8" font-weight="400" fill="#1d2733" text-anchor="start">PE bar (brass)</text>
+<circle cx="302.50" cy="44.50" r="2.40" fill="#ffffff" stroke="#1f5fae" stroke-width="0.25"/>
+<text x="302.50" y="45.50" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.5" font-weight="600" fill="#1f5fae" text-anchor="middle">4</text>
+<text x="307.00" y="45.60" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.8" font-weight="400" fill="#1d2733" text-anchor="start">SSR 40 A (on left wall)</text>
+<circle cx="302.50" cy="49.70" r="2.40" fill="#ffffff" stroke="#1f5fae" stroke-width="0.25"/>
+<text x="302.50" y="50.70" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.5" font-weight="600" fill="#1f5fae" text-anchor="middle">5</text>
+<text x="307.00" y="50.80" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.8" font-weight="400" fill="#1d2733" text-anchor="start">Controller PCB 100 × 80</text>
+<circle cx="302.50" cy="54.90" r="2.40" fill="#ffffff" stroke="#1f5fae" stroke-width="0.25"/>
+<text x="302.50" y="55.90" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.5" font-weight="600" fill="#1f5fae" text-anchor="middle">6</text>
+<text x="307.00" y="56.00" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.8" font-weight="400" fill="#1d2733" text-anchor="start">LH05-10B05 5 V PSU</text>
+<circle cx="302.50" cy="60.10" r="2.40" fill="#ffffff" stroke="#1f5fae" stroke-width="0.25"/>
+<text x="302.50" y="61.10" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.5" font-weight="600" fill="#1f5fae" text-anchor="middle">7</text>
+<text x="307.00" y="61.20" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.8" font-weight="400" fill="#1d2733" text-anchor="start">CLZ5S pump relay</text>
+<circle cx="302.50" cy="65.30" r="2.40" fill="#ffffff" stroke="#1f5fae" stroke-width="0.25"/>
+<text x="302.50" y="66.30" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.5" font-weight="600" fill="#1f5fae" text-anchor="middle">8</text>
+<text x="307.00" y="66.40" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.8" font-weight="400" fill="#1d2733" text-anchor="start">D1 Mini ESP32</text>
+<circle cx="302.50" cy="70.50" r="2.40" fill="#ffffff" stroke="#1f5fae" stroke-width="0.25"/>
+<text x="302.50" y="71.50" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.5" font-weight="600" fill="#1f5fae" text-anchor="middle">9</text>
+<text x="307.00" y="71.60" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.8" font-weight="400" fill="#1d2733" text-anchor="start">Terminals J1 / J2</text>
+<circle cx="302.50" cy="75.70" r="2.40" fill="#ffffff" stroke="#1f5fae" stroke-width="0.25"/>
+<text x="302.50" y="76.70" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.5" font-weight="600" fill="#1f5fae" text-anchor="middle">10</text>
+<text x="307.00" y="76.80" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.8" font-weight="400" fill="#1d2733" text-anchor="start">Fuses F1 / F2 (5×20)</text>
+<rect x="300.00" y="130.00" width="80.00" height="45.00" rx="0" fill="#f3f5f7" stroke="#1d2733" stroke-width="0.6"/>
+<line x1="300.00" y1="139.00" x2="380.00" y2="139.00" stroke="#7d8794" stroke-width="0.18" stroke-dasharray="3 1"/>
+<rect x="322.50" y="147.00" width="30.00" height="23.00" rx="0" fill="#ffffff" stroke="#1d2733" stroke-width="0.35"/>
+<text x="337.50" y="159.50" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.4" font-weight="500" fill="#1d2733" text-anchor="middle">SSR cut-out</text>
+<line x1="322.50" y1="145.80" x2="322.50" y2="122.50" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="352.50" y1="145.80" x2="352.50" y2="122.50" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="322.50" y1="124.00" x2="352.50" y2="124.00" stroke="#1f5fae" stroke-width="0.18"/>
+<path d="M 322.50,124.00 L 325.10,123.10 L 325.10,124.90 Z" fill="#1f5fae"/>
+<path d="M 352.50,124.00 L 349.90,124.90 L 349.90,123.10 Z" fill="#1f5fae"/>
+<text x="337.50" y="122.80" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#1f5fae" text-anchor="middle">60</text>
+<line x1="353.70" y1="147.00" x2="389.50" y2="147.00" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="353.70" y1="170.00" x2="389.50" y2="170.00" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="388.00" y1="147.00" x2="388.00" y2="170.00" stroke="#1f5fae" stroke-width="0.18"/>
+<path d="M 388.00,147.00 L 388.90,149.60 L 387.10,149.60 Z" fill="#1f5fae"/>
+<path d="M 388.00,170.00 L 387.10,167.40 L 388.90,167.40 Z" fill="#1f5fae"/>
+<text x="391.40" y="158.50" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#1f5fae" text-anchor="middle" transform="rotate(-90 391.40 158.50)">46</text>
+<line x1="300.00" y1="176.20" x2="300.00" y2="183.50" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="322.50" y1="176.20" x2="322.50" y2="183.50" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="300.00" y1="182.00" x2="322.50" y2="182.00" stroke="#1f5fae" stroke-width="0.18"/>
+<path d="M 300.00,182.00 L 302.60,181.10 L 302.60,182.90 Z" fill="#1f5fae"/>
+<path d="M 322.50,182.00 L 319.90,182.90 L 319.90,181.10 Z" fill="#1f5fae"/>
+<text x="311.25" y="186.00" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#1f5fae" text-anchor="middle">45</text>
+<line x1="298.80" y1="130.00" x2="292.50" y2="130.00" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="298.80" y1="175.00" x2="292.50" y2="175.00" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="294.00" y1="130.00" x2="294.00" y2="175.00" stroke="#1f5fae" stroke-width="0.18"/>
+<path d="M 294.00,130.00 L 294.90,132.60 L 293.10,132.60 Z" fill="#1f5fae"/>
+<path d="M 294.00,175.00 L 293.10,172.40 L 294.90,172.40 Z" fill="#1f5fae"/>
+<text x="292.80" y="152.50" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#1f5fae" text-anchor="middle" transform="rotate(-90 292.80 152.50)">90</text>
+<text x="340.00" y="197.00" font-family="IBM Plex Sans, Inter, sans-serif" font-size="4.2" font-weight="600" fill="#1d2733" text-anchor="middle">LEFT WALL</text>
+<text x="340.00" y="201.60" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.6" font-weight="400" fill="#5b6673" text-anchor="middle">SSR + heatsink  ·  1 : 2</text>
+<rect x="230" y="245" width="180" height="42" fill="#ffffff" stroke="#1d2733" stroke-width="0.6"/>
+<line x1="230" y1="259" x2="410" y2="259" stroke="#1d2733" stroke-width="0.35"/>
+<line x1="230" y1="273" x2="410" y2="273" stroke="#1d2733" stroke-width="0.35"/>
+<line x1="290" y1="259" x2="290" y2="287" stroke="#1d2733" stroke-width="0.35"/>
+<line x1="335" y1="259" x2="335" y2="287" stroke="#1d2733" stroke-width="0.35"/>
+<line x1="370" y1="259" x2="370" y2="287" stroke="#1d2733" stroke-width="0.35"/>
+<text x="234" y="251.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.6" font-weight="500" fill="#5b6673" text-anchor="start">DevilEars / beer-brewers  ·  DIY all-in-one</text>
+<text x="234" y="257" font-family="IBM Plex Sans, Inter, sans-serif" font-size="4.4" font-weight="600" fill="#1d2733" text-anchor="start">IP65 controller enclosure — layout</text>
+<text x="234" y="263.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.0" font-weight="600" fill="#5b6673" text-anchor="start">PROJECT</text>
+<text x="234" y="269.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.2" font-weight="500" fill="#1d2733" text-anchor="start">diy-all-in-one</text>
+<text x="294" y="263.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.0" font-weight="600" fill="#5b6673" text-anchor="start">SCALE</text>
+<text x="294" y="269.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.2" font-weight="500" fill="#1d2733" text-anchor="start">1 : 1.6</text>
+<text x="339" y="263.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.0" font-weight="600" fill="#5b6673" text-anchor="start">SHEET</text>
+<text x="339" y="269.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.2" font-weight="500" fill="#1d2733" text-anchor="start">3 / 3</text>
+<text x="374" y="263.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.0" font-weight="600" fill="#5b6673" text-anchor="start">REV</text>
+<text x="374" y="269.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.2" font-weight="500" fill="#1d2733" text-anchor="start">0.1 review</text>
+<text x="234" y="277.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.0" font-weight="600" fill="#5b6673" text-anchor="start">UNITS</text>
+<text x="234" y="283.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#1d2733" text-anchor="start">mm  ·  3rd-angle</text>
+<text x="294" y="277.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.0" font-weight="600" fill="#5b6673" text-anchor="start">DATE</text>
+<text x="294" y="283.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#1d2733" text-anchor="start">2026-11-24</text>
+<text x="339" y="277.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.0" font-weight="600" fill="#5b6673" text-anchor="start">DRAWN</text>
+<text x="339" y="283.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#1d2733" text-anchor="start">Grok Bot</text>
+<text x="374" y="277.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.0" font-weight="600" fill="#5b6673" text-anchor="start">STATUS</text>
+<text x="374" y="283.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="600" fill="#b3261e" text-anchor="start">DESIGN FOR REVIEW</text>
+<rect x="102" y="245" width="124" height="42" fill="#ffffff" stroke="#1d2733" stroke-width="0.35"/>
+<text x="105" y="250.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.4" font-weight="600" fill="#5b6673" text-anchor="start">NOTES</text>
+<text x="105" y="255.0" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.35" font-weight="400" fill="#1d2733" text-anchor="start">1. Enclosure: Communica ENL241610P, 240 × 160 × 90, IP65 ABS.</text>
+<text x="105" y="258.6" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.35" font-weight="400" fill="#1d2733" text-anchor="start">2. Mains glands G1–G3 (M20) bottom face, left; sensor gland G4 right.</text>
+<text x="105" y="262.2" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.35" font-weight="400" fill="#1d2733" text-anchor="start">3. SSR on left wall; KHS-1B heatsink outside over the 60 × 46 cut-out.</text>
+<text x="105" y="265.8" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.35" font-weight="400" fill="#1d2733" text-anchor="start">4. 100 mm DIN rail: 2P 16 A MCB + PE bar. All metal parts to PE.</text>
+<text x="105" y="269.4" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.35" font-weight="400" fill="#1d2733" text-anchor="start">5. Keep ≥ 6 mm between mains copper/wiring and the low-voltage zone.</text>
+<text x="105" y="273.0" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.35" font-weight="400" fill="#1d2733" text-anchor="start">6. Positions are layout targets; confirm against parts on the bench.</text>
+<text x="105" y="276.6" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.35" font-weight="400" fill="#1d2733" text-anchor="start">7. Every gland / cut-out reduces IP: use rated glands and seal.</text>
+</svg>

@@ -1,0 +1,262 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+<defs><pattern id="hatch" width="2.2" height="2.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2.2" height="2.2" fill="#eef1f4"/><line x1="0" y1="0" x2="0" y2="2.2" stroke="#8a96a3" stroke-width="0.35"/></pattern></defs>
+<rect width="420" height="297" fill="#ffffff"/>
+<rect x="10" y="10" width="400" height="277" fill="none" stroke="#1d2733" stroke-width="0.7"/>
+<line x1="60.0" y1="10" x2="60.0" y2="14" stroke="#1d2733" stroke-width="0.3"/><line x1="60.0" y1="283" x2="60.0" y2="287" stroke="#1d2733" stroke-width="0.3"/>
+<line x1="110.0" y1="10" x2="110.0" y2="14" stroke="#1d2733" stroke-width="0.3"/><line x1="110.0" y1="283" x2="110.0" y2="287" stroke="#1d2733" stroke-width="0.3"/>
+<line x1="160.0" y1="10" x2="160.0" y2="14" stroke="#1d2733" stroke-width="0.3"/><line x1="160.0" y1="283" x2="160.0" y2="287" stroke="#1d2733" stroke-width="0.3"/>
+<line x1="210.0" y1="10" x2="210.0" y2="14" stroke="#1d2733" stroke-width="0.3"/><line x1="210.0" y1="283" x2="210.0" y2="287" stroke="#1d2733" stroke-width="0.3"/>
+<line x1="260.0" y1="10" x2="260.0" y2="14" stroke="#1d2733" stroke-width="0.3"/><line x1="260.0" y1="283" x2="260.0" y2="287" stroke="#1d2733" stroke-width="0.3"/>
+<line x1="310.0" y1="10" x2="310.0" y2="14" stroke="#1d2733" stroke-width="0.3"/><line x1="310.0" y1="283" x2="310.0" y2="287" stroke="#1d2733" stroke-width="0.3"/>
+<line x1="360.0" y1="10" x2="360.0" y2="14" stroke="#1d2733" stroke-width="0.3"/><line x1="360.0" y1="283" x2="360.0" y2="287" stroke="#1d2733" stroke-width="0.3"/>
+<line x1="35.25" y1="180.00" x2="134.75" y2="180.00" stroke="#7d8794" stroke-width="0.35" stroke-dasharray="5 1.5"/>
+<text x="136.75" y="181.00" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.4" font-weight="400" fill="#5b6673" text-anchor="start">kettle floor</text>
+<path d="M 44.75,157.50 L 45.00,157.50 L 45.00,97.50 L 44.75,97.50 Z M 125.00,157.50 L 125.25,157.50 L 125.25,97.50 L 125.00,97.50 Z" fill="url(#hatch)" fill-rule="evenodd" stroke="#1d2733" stroke-width="0.35" stroke-linejoin="round"/>
+<path d="M 45.00,157.50 L 116.25,157.50 L 116.25,163.75 L 118.75,163.75 L 118.75,157.50 L 125.00,157.50 L 125.00,157.12 L 45.00,157.12 Z" fill="url(#hatch)" fill-rule="evenodd" stroke="#1d2733" stroke-width="0.35" stroke-linejoin="round"/>
+<path d="M 45.50,115.00 L 124.50,115.00 L 124.50,114.70 L 45.50,114.70 Z" fill="url(#hatch)" fill-rule="evenodd" stroke="#1d2733" stroke-width="0.35" stroke-linejoin="round"/>
+<path d="M 105.00,181.50 L 105.36,181.29 L 105.66,180.99 L 105.88,180.62 L 105.99,180.21 L 105.99,179.79 L 105.88,179.38 L 105.66,179.01 L 105.38,178.72 L 105.38,156.00 L 106.25,156.00 L 106.25,154.38 L 105.38,154.38 L 105.38,152.50 L 103.38,152.50 L 103.38,154.38 L 102.50,154.38 L 102.50,156.00 L 103.38,156.00 L 103.38,178.72 L 103.09,179.01 L 102.87,179.38 L 102.76,179.79 L 102.76,180.21 L 102.87,180.62 L 103.09,180.99 L 103.39,181.29 L 103.75,181.50 L 104.16,181.61 L 104.59,181.61 Z M 46.87,181.50 L 47.24,181.29 L 47.54,180.99 L 47.75,180.62 L 47.86,180.21 L 47.86,179.79 L 47.75,179.38 L 47.54,179.01 L 47.25,178.72 L 47.25,156.00 L 48.13,156.00 L 48.13,154.38 L 47.25,154.38 L 47.25,152.50 L 45.25,152.50 L 45.25,154.38 L 44.37,154.38 L 44.37,156.00 L 45.25,156.00 L 45.25,178.72 L 44.96,179.01 L 44.75,179.38 L 44.64,179.79 L 44.64,180.21 L 44.75,180.62 L 44.96,180.99 L 45.26,181.29 L 45.63,181.50 L 46.04,181.61 L 46.46,181.61 Z" fill="#ffffff" fill-rule="evenodd" stroke="#1d2733" stroke-width="0.35" stroke-linejoin="round"/>
+<path d="M 85.75,63.25 L 85.69,62.96 L 85.53,62.72 L 85.29,62.56 L 85.00,62.50 L 84.71,62.56 L 84.47,62.72 L 84.31,62.96 L 84.25,63.25 L 84.25,100.50 L 85.75,100.50 Z" fill="#ffffff" fill-rule="evenodd" stroke="#1d2733" stroke-width="0.35" stroke-linejoin="round"/>
+<line x1="85.00" y1="75.50" x2="85.00" y2="186.00" stroke="#7d8794" stroke-width="0.18" stroke-dasharray="6 1.2 1 1.2"/>
+<line x1="44.75" y1="181.20" x2="44.75" y2="195.50" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="125.25" y1="181.20" x2="125.25" y2="195.50" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="44.75" y1="194.00" x2="125.25" y2="194.00" stroke="#1f5fae" stroke-width="0.18"/>
+<path d="M 44.75,194.00 L 47.35,193.10 L 47.35,194.90 Z" fill="#1f5fae"/>
+<path d="M 125.25,194.00 L 122.65,194.90 L 122.65,193.10 Z" fill="#1f5fae"/>
+<text x="85.00" y="198.00" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#1f5fae" text-anchor="middle">Ø322 OD</text>
+<line x1="43.55" y1="157.50" x2="31.25" y2="157.50" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="43.55" y1="97.50" x2="31.25" y2="97.50" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="32.75" y1="157.50" x2="32.75" y2="97.50" stroke="#1f5fae" stroke-width="0.18"/>
+<path d="M 32.75,157.50 L 31.85,154.90 L 33.65,154.90 Z" fill="#1f5fae"/>
+<path d="M 32.75,97.50 L 33.65,100.10 L 31.85,100.10 Z" fill="#1f5fae"/>
+<text x="31.55" y="127.50" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#1f5fae" text-anchor="middle" transform="rotate(-90 31.55 127.50)">240</text>
+<line x1="43.55" y1="180.00" x2="19.25" y2="180.00" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="43.55" y1="157.50" x2="19.25" y2="157.50" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="20.75" y1="180.00" x2="20.75" y2="157.50" stroke="#1f5fae" stroke-width="0.18"/>
+<path d="M 20.75,180.00 L 19.85,177.40 L 21.65,177.40 Z" fill="#1f5fae"/>
+<path d="M 20.75,157.50 L 21.65,160.10 L 19.85,160.10 Z" fill="#1f5fae"/>
+<text x="19.55" y="168.75" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#1f5fae" text-anchor="middle" transform="rotate(-90 19.55 168.75)">90</text>
+<line x1="124.95" y1="180.00" x2="136.75" y2="180.00" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="124.95" y1="152.50" x2="136.75" y2="152.50" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="135.25" y1="180.00" x2="135.25" y2="152.50" stroke="#1f5fae" stroke-width="0.18"/>
+<path d="M 135.25,180.00 L 134.35,177.40 L 136.15,177.40 Z" fill="#1f5fae"/>
+<path d="M 135.25,152.50 L 136.15,155.10 L 134.35,155.10 Z" fill="#1f5fae"/>
+<text x="138.65" y="166.25" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#1f5fae" text-anchor="middle" transform="rotate(-90 138.65 166.25)">110 legs</text>
+<line x1="45.50" y1="113.80" x2="45.50" y2="107.50" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="124.50" y1="113.80" x2="124.50" y2="107.50" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="45.50" y1="109.00" x2="124.50" y2="109.00" stroke="#1f5fae" stroke-width="0.18"/>
+<path d="M 45.50,109.00 L 48.10,108.10 L 48.10,109.90 Z" fill="#1f5fae"/>
+<path d="M 124.50,109.00 L 121.90,109.90 L 121.90,108.10 Z" fill="#1f5fae"/>
+<text x="85.00" y="107.80" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#1f5fae" text-anchor="middle">Ø316 top plate</text>
+<line x1="102.50" y1="156.90" x2="147.25" y2="143.50" stroke="#1f5fae" stroke-width="0.18"/>
+<circle cx="102.50" cy="156.90" r="0.50" fill="#1f5fae" stroke="#1f5fae" stroke-width="0.1"/>
+<line x1="147.25" y1="143.50" x2="153.25" y2="143.50" stroke="#1f5fae" stroke-width="0.18"/>
+<text x="154.25" y="144.50" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.8" font-weight="400" fill="#1d2733" text-anchor="start">False bottom Ø320</text>
+<line x1="85.30" y1="82.50" x2="125.00" y2="67.50" stroke="#1f5fae" stroke-width="0.18"/>
+<circle cx="85.30" cy="82.50" r="0.50" fill="#1f5fae" stroke="#1f5fae" stroke-width="0.1"/>
+<line x1="125.00" y1="67.50" x2="131.00" y2="67.50" stroke="#1f5fae" stroke-width="0.18"/>
+<text x="132.00" y="68.50" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.8" font-weight="400" fill="#1d2733" text-anchor="start">Bail handle Ø6 rod (edge-on)</text>
+<line x1="124.95" y1="127.50" x2="147.25" y2="120.00" stroke="#1f5fae" stroke-width="0.18"/>
+<circle cx="124.95" cy="127.50" r="0.50" fill="#1f5fae" stroke="#1f5fae" stroke-width="0.1"/>
+<line x1="147.25" y1="120.00" x2="153.25" y2="120.00" stroke="#1f5fae" stroke-width="0.18"/>
+<text x="154.25" y="121.00" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.8" font-weight="400" fill="#1d2733" text-anchor="start">1.0 perf. wall</text>
+<text x="85.00" y="210.00" font-family="IBM Plex Sans, Inter, sans-serif" font-size="4.2" font-weight="600" fill="#1d2733" text-anchor="middle">SECTION — IN KETTLE</text>
+<text x="85.00" y="214.60" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.6" font-weight="400" fill="#5b6673" text-anchor="middle">pipe shown at working height</text>
+<rect x="180.00" y="60.00" width="129.38" height="30.00" rx="0" fill="#f6f8fa" stroke="#1d2733" stroke-width="0.6"/>
+<rect x="180.38" y="61.75" width="125.50" height="26.50" rx="0" fill="#e7ecf1" stroke="#7d8794" stroke-width="0.18" stroke-dasharray="2 1"/>
+<circle cx="182.38" cy="63.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="183.18" cy="65.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="182.38" cy="66.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="183.18" cy="67.95" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="182.38" cy="69.35" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="183.18" cy="70.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="182.38" cy="72.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="183.18" cy="73.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="183.97" cy="63.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="184.78" cy="65.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="183.97" cy="66.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="184.78" cy="67.95" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="183.97" cy="69.35" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="184.78" cy="70.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="183.97" cy="72.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="184.78" cy="73.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="185.57" cy="63.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="186.38" cy="65.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="185.57" cy="66.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="186.38" cy="67.95" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="185.57" cy="69.35" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="186.38" cy="70.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="185.57" cy="72.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="186.38" cy="73.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="187.18" cy="63.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="187.98" cy="65.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="187.18" cy="66.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="187.98" cy="67.95" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="187.18" cy="69.35" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="187.98" cy="70.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="187.18" cy="72.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="187.98" cy="73.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="188.78" cy="63.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="189.58" cy="65.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="188.78" cy="66.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="189.58" cy="67.95" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="188.78" cy="69.35" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="189.58" cy="70.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="188.78" cy="72.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="189.58" cy="73.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="190.38" cy="63.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="191.18" cy="65.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="190.38" cy="66.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="191.18" cy="67.95" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="190.38" cy="69.35" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="191.18" cy="70.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="190.38" cy="72.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="191.18" cy="73.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="191.97" cy="63.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="192.78" cy="65.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="191.97" cy="66.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="192.78" cy="67.95" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="191.97" cy="69.35" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="192.78" cy="70.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="191.97" cy="72.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="192.78" cy="73.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="193.57" cy="63.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="194.38" cy="65.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="193.57" cy="66.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="194.38" cy="67.95" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="193.57" cy="69.35" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="194.38" cy="70.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="193.57" cy="72.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="194.38" cy="73.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="195.18" cy="63.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="195.98" cy="65.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="195.18" cy="66.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="195.98" cy="67.95" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="195.18" cy="69.35" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="195.98" cy="70.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="195.18" cy="72.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="195.98" cy="73.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="196.78" cy="63.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="197.58" cy="65.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="196.78" cy="66.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="197.58" cy="67.95" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="196.78" cy="69.35" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="197.58" cy="70.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="196.78" cy="72.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="197.58" cy="73.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="198.38" cy="63.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="199.18" cy="65.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="198.38" cy="66.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="199.18" cy="67.95" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="198.38" cy="69.35" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="199.18" cy="70.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="198.38" cy="72.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="199.18" cy="73.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="199.97" cy="63.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="200.78" cy="65.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="199.97" cy="66.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="200.78" cy="67.95" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="199.97" cy="69.35" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="200.78" cy="70.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="199.97" cy="72.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="200.78" cy="73.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="201.57" cy="63.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="202.38" cy="65.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="201.57" cy="66.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="202.38" cy="67.95" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="201.57" cy="69.35" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="202.38" cy="70.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="201.57" cy="72.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="202.38" cy="73.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="203.18" cy="63.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="203.98" cy="65.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="203.18" cy="66.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="203.98" cy="67.95" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="203.18" cy="69.35" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="203.98" cy="70.75" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="203.18" cy="72.15" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<circle cx="203.98" cy="73.55" r="0.35" fill="none" stroke="#5b6673" stroke-width="0.12"/>
+<text x="243.12" y="76.00" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#5b6673" text-anchor="middle">perforated field  Ø2 holes</text>
+<rect x="306.25" y="60.00" width="3.12" height="30.00" rx="0" fill="#ffffff" stroke="#1d2733" stroke-width="0.18"/>
+<line x1="180.00" y1="58.80" x2="180.00" y2="50.50" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="309.38" y1="58.80" x2="309.38" y2="50.50" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="180.00" y1="52.00" x2="309.38" y2="52.00" stroke="#1f5fae" stroke-width="0.18"/>
+<path d="M 180.00,52.00 L 182.60,51.10 L 182.60,52.90 Z" fill="#1f5fae"/>
+<path d="M 309.38,52.00 L 306.77,52.90 L 306.77,51.10 Z" fill="#1f5fae"/>
+<text x="244.69" y="50.80" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#1f5fae" text-anchor="middle">1035  (π × 321 + 25 lap)</text>
+<line x1="178.80" y1="60.00" x2="172.50" y2="60.00" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="178.80" y1="90.00" x2="172.50" y2="90.00" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="174.00" y1="60.00" x2="174.00" y2="90.00" stroke="#1f5fae" stroke-width="0.18"/>
+<path d="M 174.00,60.00 L 174.90,62.60 L 173.10,62.60 Z" fill="#1f5fae"/>
+<path d="M 174.00,90.00 L 173.10,87.40 L 174.90,87.40 Z" fill="#1f5fae"/>
+<text x="172.80" y="75.00" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#1f5fae" text-anchor="middle" transform="rotate(-90 172.80 75.00)">240</text>
+<line x1="306.25" y1="91.20" x2="306.25" y2="98.50" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="309.38" y1="91.20" x2="309.38" y2="98.50" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="306.25" y1="97.00" x2="309.38" y2="97.00" stroke="#1f5fae" stroke-width="0.18"/>
+<path d="M 306.25,97.00 L 308.85,96.10 L 308.85,97.90 Z" fill="#1f5fae"/>
+<path d="M 309.38,97.00 L 306.77,97.90 L 306.77,96.10 Z" fill="#1f5fae"/>
+<text x="307.81" y="101.00" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#1f5fae" text-anchor="middle">25 lap</text>
+<line x1="255.68" y1="60.88" x2="265.68" y2="44.00" stroke="#1f5fae" stroke-width="0.18"/>
+<circle cx="255.68" cy="60.88" r="0.50" fill="#1f5fae" stroke="#1f5fae" stroke-width="0.1"/>
+<line x1="265.68" y1="44.00" x2="271.68" y2="44.00" stroke="#1f5fae" stroke-width="0.18"/>
+<text x="272.68" y="45.00" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.8" font-weight="400" fill="#1d2733" text-anchor="start">14 plain band, top + bottom</text>
+<text x="244.69" y="114.00" font-family="IBM Plex Sans, Inter, sans-serif" font-size="4.2" font-weight="600" fill="#1d2733" text-anchor="middle">FLAT BLANK</text>
+<text x="244.69" y="118.60" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.6" font-weight="400" fill="#5b6673" text-anchor="middle">1 : 8   ·   rolls to Ø322 OD</text>
+<circle cx="228.00" cy="170.00" r="32.00" fill="#f6f8fa" stroke="#1d2733" stroke-width="0.6"/>
+<circle cx="228.00" cy="170.00" r="30.00" fill="none" stroke="#7d8794" stroke-width="0.18" stroke-dasharray="2 1"/>
+<line x1="190.00" y1="170.00" x2="266.00" y2="170.00" stroke="#7d8794" stroke-width="0.18" stroke-dasharray="6 1.2 1 1.2"/>
+<line x1="228.00" y1="132.00" x2="228.00" y2="208.00" stroke="#7d8794" stroke-width="0.18" stroke-dasharray="6 1.2 1 1.2"/>
+<line x1="196.00" y1="168.80" x2="196.00" y2="128.50" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="260.00" y1="168.80" x2="260.00" y2="128.50" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="196.00" y1="130.00" x2="260.00" y2="130.00" stroke="#1f5fae" stroke-width="0.18"/>
+<path d="M 196.00,130.00 L 198.60,129.10 L 198.60,130.90 Z" fill="#1f5fae"/>
+<path d="M 260.00,130.00 L 257.40,130.90 L 257.40,129.10 Z" fill="#1f5fae"/>
+<text x="228.00" y="128.80" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#1f5fae" text-anchor="middle">Ø320</text>
+<text x="228.00" y="216.00" font-family="IBM Plex Sans, Inter, sans-serif" font-size="4.2" font-weight="600" fill="#1d2733" text-anchor="middle">FALSE BOTTOM</text>
+<text x="228.00" y="220.60" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.6" font-weight="400" fill="#5b6673" text-anchor="middle">bought, Ø320  ·  1 : 5</text>
+<circle cx="330.00" cy="170.00" r="31.60" fill="#f6f8fa" stroke="#1d2733" stroke-width="0.6"/>
+<circle cx="330.00" cy="170.00" r="29.60" fill="none" stroke="#7d8794" stroke-width="0.18" stroke-dasharray="2 1"/>
+<circle cx="330.00" cy="170.00" r="2.20" fill="#ffffff" stroke="#1d2733" stroke-width="0.35"/>
+<line x1="292.40" y1="170.00" x2="367.60" y2="170.00" stroke="#7d8794" stroke-width="0.18" stroke-dasharray="6 1.2 1 1.2"/>
+<line x1="330.00" y1="132.40" x2="330.00" y2="207.60" stroke="#7d8794" stroke-width="0.18" stroke-dasharray="6 1.2 1 1.2"/>
+<line x1="298.40" y1="168.80" x2="298.40" y2="128.90" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="361.60" y1="168.80" x2="361.60" y2="128.90" stroke="#1f5fae" stroke-width="0.18"/>
+<line x1="298.40" y1="130.40" x2="361.60" y2="130.40" stroke="#1f5fae" stroke-width="0.18"/>
+<path d="M 298.40,130.40 L 301.00,129.50 L 301.00,131.30 Z" fill="#1f5fae"/>
+<path d="M 361.60,130.40 L 359.00,131.30 L 359.00,129.50 Z" fill="#1f5fae"/>
+<text x="330.00" y="129.20" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#1f5fae" text-anchor="middle">Ø316</text>
+<text x="330.00" y="215.60" font-family="IBM Plex Sans, Inter, sans-serif" font-size="4.2" font-weight="600" fill="#1d2733" text-anchor="middle">TOP PLATE</text>
+<text x="330.00" y="220.20" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.6" font-weight="400" fill="#5b6673" text-anchor="middle">Ø316, Ø22 centre hole  ·  1 : 5</text>
+<rect x="230" y="245" width="180" height="42" fill="#ffffff" stroke="#1d2733" stroke-width="0.6"/>
+<line x1="230" y1="259" x2="410" y2="259" stroke="#1d2733" stroke-width="0.35"/>
+<line x1="230" y1="273" x2="410" y2="273" stroke="#1d2733" stroke-width="0.35"/>
+<line x1="290" y1="259" x2="290" y2="287" stroke="#1d2733" stroke-width="0.35"/>
+<line x1="335" y1="259" x2="335" y2="287" stroke="#1d2733" stroke-width="0.35"/>
+<line x1="370" y1="259" x2="370" y2="287" stroke="#1d2733" stroke-width="0.35"/>
+<text x="234" y="251.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.6" font-weight="500" fill="#5b6673" text-anchor="start">DevilEars / beer-brewers  ·  DIY all-in-one</text>
+<text x="234" y="257" font-family="IBM Plex Sans, Inter, sans-serif" font-size="4.4" font-weight="600" fill="#1d2733" text-anchor="start">Malt pipe, false bottom &amp; top plate</text>
+<text x="234" y="263.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.0" font-weight="600" fill="#5b6673" text-anchor="start">PROJECT</text>
+<text x="234" y="269.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.2" font-weight="500" fill="#1d2733" text-anchor="start">diy-all-in-one</text>
+<text x="294" y="263.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.0" font-weight="600" fill="#5b6673" text-anchor="start">SCALE</text>
+<text x="294" y="269.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.2" font-weight="500" fill="#1d2733" text-anchor="start">1 : 4 · 1 : 5 · 1 : 8</text>
+<text x="339" y="263.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.0" font-weight="600" fill="#5b6673" text-anchor="start">SHEET</text>
+<text x="339" y="269.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.2" font-weight="500" fill="#1d2733" text-anchor="start">2 / 3</text>
+<text x="374" y="263.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.0" font-weight="600" fill="#5b6673" text-anchor="start">REV</text>
+<text x="374" y="269.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.2" font-weight="500" fill="#1d2733" text-anchor="start">0.1 review</text>
+<text x="234" y="277.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.0" font-weight="600" fill="#5b6673" text-anchor="start">UNITS</text>
+<text x="234" y="283.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#1d2733" text-anchor="start">mm  ·  3rd-angle</text>
+<text x="294" y="277.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.0" font-weight="600" fill="#5b6673" text-anchor="start">DATE</text>
+<text x="294" y="283.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#1d2733" text-anchor="start">2026-11-24</text>
+<text x="339" y="277.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.0" font-weight="600" fill="#5b6673" text-anchor="start">DRAWN</text>
+<text x="339" y="283.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="500" fill="#1d2733" text-anchor="start">Grok Bot</text>
+<text x="374" y="277.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.0" font-weight="600" fill="#5b6673" text-anchor="start">STATUS</text>
+<text x="374" y="283.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="3.0" font-weight="600" fill="#b3261e" text-anchor="start">DESIGN FOR REVIEW</text>
+<rect x="102" y="245" width="124" height="42" fill="#ffffff" stroke="#1d2733" stroke-width="0.35"/>
+<text x="105" y="250.5" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.4" font-weight="600" fill="#5b6673" text-anchor="start">NOTES</text>
+<text x="105" y="255.0" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.35" font-weight="400" fill="#1d2733" text-anchor="start">1. Perforated 304 sheet 1.0 mm, Ø2 holes (pitch to suit supplier, ≈4).</text>
+<text x="105" y="258.6" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.35" font-weight="400" fill="#1d2733" text-anchor="start">2. Roll blank to Ø322 OD; 25 mm lap seam, 2 rows of rivets / M4 A2.</text>
+<text x="105" y="262.2" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.35" font-weight="400" fill="#1d2733" text-anchor="start">3. Leave 12–15 mm unperforated bands top and bottom for stiffness.</text>
+<text x="105" y="265.8" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.35" font-weight="400" fill="#1d2733" text-anchor="start">4. False bottom: bought 320 mm, carried 90 mm above kettle floor.</text>
+<text x="105" y="269.4" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.35" font-weight="400" fill="#1d2733" text-anchor="start">5. Legs: 3 × M8 A2 rod, 110 long, at 120°, clear of element loop.</text>
+<text x="105" y="273.0" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.35" font-weight="400" fill="#1d2733" text-anchor="start">6. Top plate Ø316 with Ø22 centre hole for the return hose.</text>
+<text x="105" y="276.6" font-family="IBM Plex Sans, Inter, sans-serif" font-size="2.35" font-weight="400" fill="#1d2733" text-anchor="start">7. Handle: Ø6 A2 rod, bent; drilled bosses at 90° / 270°.</text>
+</svg>
