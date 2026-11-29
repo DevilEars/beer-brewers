@@ -1,3 +1,9 @@
+# beer-brewers
+
+Open-source beer brewing software and a DIY hardware resource.
+
+- [Designs (rev-0 draft)](designs.html) — a first-pass gallery of CAD renders, drawings and schematics
+
 ## Welcome to GitHub Pages
 
 You can use the [editor on GitHub](https://github.com/DevilEars/beer-brewers/edit/gh-pages/index.md) to maintain and preview the content for your website in Markdown files.
