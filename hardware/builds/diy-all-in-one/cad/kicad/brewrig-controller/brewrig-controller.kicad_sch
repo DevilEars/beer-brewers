@@ -1,0 +1,3247 @@
+(kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0") (uuid "81587260-3004-4125-9792-07a3a141835b") (paper "A3")
+ (title_block (title "Brewrig custom controller PCB (from-scratch plan)") (date "2026-11-24") (rev "0.1-review") (company "DevilEars / beer-brewers — DESIGN FOR REVIEW, NOT BUILD-APPROVED") (comment 1 "DESIGN FOR REVIEW - registered electrician sign-off (SANS 10142-1)") (comment 2 "PE not on PCB: bond enclosure/kettle/element/pump at DIN PE bar") (comment 3 "Mains area: >= 6 mm creepage + routed slot to LV copper") (comment 4 "Brautomat32 (MIT): D5 SSR, D0 pump, D3 DS18B20, D8 buzzer"))
+ (lib_symbols
+(symbol "brewrig:D1_Mini_ESP32"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "A"
+      (at 0 15.24 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify bottom)))
+    (property "Value" "D1 Mini ESP32 (Brautomat32 D-labels)"
+      (at 0 -15.24 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify top)))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Wemos/LOLIN-style D1 Mini ESP32 module; only pins used by this design are drawn"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "D1_Mini_ESP32_0_1"
+      (rectangle
+        (start -15.24 13.97)
+        (end 15.24 -13.97)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "D1_Mini_ESP32_1_1"
+      (pin power_in line
+        (at -17.78 11.43 0)
+        (length 2.54)
+        (name "5V"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin power_out line
+        (at -17.78 8.89 0)
+        (length 2.54)
+        (name "3V3"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin power_in line
+        (at -17.78 3.81 0)
+        (length 2.54)
+        (name "GND"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin bidirectional line
+        (at 17.78 11.43 180)
+        (length 2.54)
+        (name "D0"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "10"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin bidirectional line
+        (at 17.78 8.89 180)
+        (length 2.54)
+        (name "D1"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "11"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin bidirectional line
+        (at 17.78 6.35 180)
+        (length 2.54)
+        (name "D2"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "12"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin bidirectional line
+        (at 17.78 3.81 180)
+        (length 2.54)
+        (name "D3"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "13"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin bidirectional line
+        (at 17.78 1.27 180)
+        (length 2.54)
+        (name "D5"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "14"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin bidirectional line
+        (at 17.78 -1.27 180)
+        (length 2.54)
+        (name "D8"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "15"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin bidirectional line
+        (at 17.78 -3.81 180)
+        (length 2.54)
+        (name "D9/SCK"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "16"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin bidirectional line
+        (at 17.78 -6.35 180)
+        (length 2.54)
+        (name "D10/MISO"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "17"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin bidirectional line
+        (at 17.78 -8.89 180)
+        (length 2.54)
+        (name "D11/MOSI"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "18"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin bidirectional line
+        (at 17.78 -11.43 180)
+        (length 2.54)
+        (name "D13/CS0"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "19"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "brewrig:LH05-10B05"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 5.08 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify bottom)))
+    (property "Value" "LH05-10B05 (5 V 1 A)"
+      (at 0 -5.08 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify top)))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Mornsun LH05-10B05 encapsulated AC/DC module, 85-305 VAC in, 5 V 1 A out"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "LH05-10B05_0_1"
+      (rectangle
+        (start -8.89 3.81)
+        (end 8.89 -3.81)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "LH05-10B05_1_1"
+      (pin passive line
+        (at -11.43 1.27 0)
+        (length 2.54)
+        (name "AC/L"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -11.43 -1.27 0)
+        (length 2.54)
+        (name "AC/N"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin power_out line
+        (at 11.43 1.27 180)
+        (length 2.54)
+        (name "+Vo"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin power_out line
+        (at 11.43 -1.27 180)
+        (length 2.54)
+        (name "-Vo"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "4"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "brewrig:SSR_DC_AC"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "SSR"
+      (at 0 5.08 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify bottom)))
+    (property "Value" "KSI240D40-L 40 A"
+      (at 0 -5.08 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify top)))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Panel SSR, zero-cross, 24-280 VAC 40 A, DC control 4-32 V. Mount on KHS-1B heatsink."
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "SSR_DC_AC_0_1"
+      (rectangle
+        (start -10.16 3.81)
+        (end 10.16 -3.81)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "SSR_DC_AC_1_1"
+      (pin passive line
+        (at -12.70 1.27 0)
+        (length 2.54)
+        (name "+IN"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 -1.27 0)
+        (length 2.54)
+        (name "-IN"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "4"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 12.70 1.27 180)
+        (length 2.54)
+        (name "1/L1"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 12.70 -1.27 180)
+        (length 2.54)
+        (name "2/T1"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "brewrig:RCD_2P"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "RCD"
+      (at 0 6.35 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify bottom)))
+    (property "Value" "In-line RCD 16 A 30 mA"
+      (at 0 -6.35 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify top)))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Portable in-line RCD adaptor (plug/socket), 30 mA trip, PE passed straight through"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "RCD_2P_0_1"
+      (rectangle
+        (start -11.43 5.08)
+        (end 11.43 -5.08)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "RCD_2P_1_1"
+      (pin passive line
+        (at -13.97 2.54 0)
+        (length 2.54)
+        (name "L_IN"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -13.97 0.00 0)
+        (length 2.54)
+        (name "N_IN"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -13.97 -2.54 0)
+        (length 2.54)
+        (name "PE_IN"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "5"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 13.97 2.54 180)
+        (length 2.54)
+        (name "L_OUT"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 13.97 0.00 180)
+        (length 2.54)
+        (name "N_OUT"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "4"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 13.97 -2.54 180)
+        (length 2.54)
+        (name "PE_OUT"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "6"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "brewrig:MCB_2P"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "Q"
+      (at 0 5.08 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify bottom)))
+    (property "Value" "2P MCB 16 A C-curve"
+      (at 0 -5.08 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify top)))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "DIN-rail double-pole miniature circuit breaker (isolator + overcurrent)"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "MCB_2P_0_1"
+      (rectangle
+        (start -7.62 3.81)
+        (end 7.62 -3.81)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "MCB_2P_1_1"
+      (pin passive line
+        (at -10.16 1.27 0)
+        (length 2.54)
+        (name "L"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -10.16 -1.27 0)
+        (length 2.54)
+        (name "N"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 10.16 1.27 180)
+        (length 2.54)
+        (name "L"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 10.16 -1.27 180)
+        (length 2.54)
+        (name "N"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "4"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "brewrig:PSU_5V3A"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 6.35 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify bottom)))
+    (property "Value" "5 V 3 A DIN/enclosed PSU"
+      (at 0 -6.35 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify top)))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Enclosed 230 VAC to 5 VDC 3 A supply (e.g. Mean Well class)"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "PSU_5V3A_0_1"
+      (rectangle
+        (start -8.89 5.08)
+        (end 8.89 -5.08)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "PSU_5V3A_1_1"
+      (pin passive line
+        (at -11.43 2.54 0)
+        (length 2.54)
+        (name "L"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -11.43 0.00 0)
+        (length 2.54)
+        (name "N"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -11.43 -2.54 0)
+        (length 2.54)
+        (name "PE"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "5"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin power_out line
+        (at 11.43 2.54 180)
+        (length 2.54)
+        (name "+V"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin power_out line
+        (at 11.43 0.00 180)
+        (length 2.54)
+        (name "-V"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "4"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "brewrig:Relay_Module_1ch"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "K"
+      (at 0 6.35 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify bottom)))
+    (property "Value" "1-ch 5 V relay module (10 A)"
+      (at 0 -6.35 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify top)))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Opto-isolated single-channel relay board, 5 V coil, contacts rated 10 A 250 VAC"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "Relay_Module_1ch_0_1"
+      (rectangle
+        (start -10.16 5.08)
+        (end 10.16 -5.08)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "Relay_Module_1ch_1_1"
+      (pin passive line
+        (at -12.70 2.54 0)
+        (length 2.54)
+        (name "VCC"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 0.00 0)
+        (length 2.54)
+        (name "IN"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.70 -2.54 0)
+        (length 2.54)
+        (name "GND"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 12.70 2.54 180)
+        (length 2.54)
+        (name "COM"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "4"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 12.70 0.00 180)
+        (length 2.54)
+        (name "NO"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "5"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 12.70 -2.54 180)
+        (length 2.54)
+        (name "NC"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "6"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "brewrig:Plug_SANS164"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "P"
+      (at 0 6.35 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify bottom)))
+    (property "Value" "SANS 164-1 plug 16 A"
+      (at 0 -6.35 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify top)))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "SA 16 A three-pin plug to wall DB socket circuit"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "Plug_SANS164_0_1"
+      (rectangle
+        (start -6.35 5.08)
+        (end 6.35 -5.08)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "Plug_SANS164_1_1"
+      (pin passive line
+        (at 8.89 2.54 180)
+        (length 2.54)
+        (name "L"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 8.89 0.00 180)
+        (length 2.54)
+        (name "N"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 8.89 -2.54 180)
+        (length 2.54)
+        (name "E"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "Connector:Screw_Terminal_01x03"
+    (pin_names
+      (offset 1.016)
+      (hide yes))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "J"
+      (at 0 5.08 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "Screw_Terminal_01x03"
+      (at 0 -5.08 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "screw terminal"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_fp_filters" "TerminalBlock*:*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "Screw_Terminal_01x03_1_1"
+      (rectangle
+        (start -1.27 3.81)
+        (end 1.27 -3.81)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background)))
+      (polyline
+        (pts
+          (xy -0.5334 2.8702)
+          (xy 0.3302 2.032))
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -0.5334 0.3302)
+          (xy 0.3302 -0.508))
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -0.5334 -2.2098)
+          (xy 0.3302 -3.048))
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -0.3556 3.048)
+          (xy 0.508 2.2098))
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -0.3556 0.508)
+          (xy 0.508 -0.3302))
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -0.3556 -2.032)
+          (xy 0.508 -2.8702))
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (circle
+        (center 0 2.54)
+        (radius 0.635)
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (circle
+        (center 0 0)
+        (radius 0.635)
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (circle
+        (center 0 -2.54)
+        (radius 0.635)
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (pin passive line
+        (at -5.08 2.54 0)
+        (length 3.81)
+        (name "Pin_1"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -5.08 0 0)
+        (length 3.81)
+        (name "Pin_2"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -5.08 -2.54 0)
+        (length 3.81)
+        (name "Pin_3"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "Device:Fuse"
+    (pin_numbers
+      (hide yes))
+    (pin_names
+      (offset 0))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "F"
+      (at 2.032 0 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "Fuse"
+      (at -1.905 0 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at -1.778 0 90)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Fuse"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "fuse"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_fp_filters" "*Fuse*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "Fuse_0_1"
+      (rectangle
+        (start -0.762 -2.54)
+        (end 0.762 2.54)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0 2.54)
+          (xy 0 -2.54))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "Fuse_1_1"
+      (pin passive line
+        (at 0 3.81 270)
+        (length 1.27)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0 -3.81 90)
+        (length 1.27)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "Device:Varistor"
+    (pin_numbers
+      (hide yes))
+    (pin_names
+      (offset 0))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "RV"
+      (at 3.175 0 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "Varistor"
+      (at -3.175 0 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at -1.778 0 90)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Voltage dependent resistor"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Sim.Name" "kicad_builtin_varistor"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Sim.Device" "SUBCKT"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Sim.Pins" "1=A 2=B"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Sim.Params" "threshold=1k"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Sim.Library" "${KICAD9_SYMBOL_DIR}/Simulation_SPICE.sp"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "VDR resistance"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_fp_filters" "RV_* Varistor*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "Varistor_0_0"
+      (text "U"
+        (at -1.778 -2.032 0)
+        (effects
+          (font
+            (size 1.27 1.27)))))
+    (symbol "Varistor_0_1"
+      (polyline
+        (pts
+          (xy -1.905 2.54)
+          (xy -1.905 1.27)
+          (xy 1.905 -1.27))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (rectangle
+        (start -1.016 -2.54)
+        (end 1.016 2.54)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "Varistor_1_1"
+      (pin passive line
+        (at 0 3.81 270)
+        (length 1.27)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0 -3.81 90)
+        (length 1.27)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "power:+5V"
+    (power)
+    (pin_numbers
+      (hide yes))
+    (pin_names
+      (offset 0)
+      (hide yes))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "#PWR"
+      (at 0 -3.81 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "+5V"
+      (at 0 3.556 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Power symbol creates a global label with name \"+5V\""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "global power"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "+5V_0_1"
+      (polyline
+        (pts
+          (xy -0.762 1.27)
+          (xy 0 2.54))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0 2.54)
+          (xy 0.762 1.27))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0 0)
+          (xy 0 2.54))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "+5V_1_1"
+      (pin power_in line
+        (at 0 0 90)
+        (length 0)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "power:GND"
+    (power)
+    (pin_numbers
+      (hide yes))
+    (pin_names
+      (offset 0)
+      (hide yes))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "#PWR"
+      (at 0 -6.35 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 0 -3.81 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "global power"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "GND_0_1"
+      (polyline
+        (pts
+          (xy 0 0)
+          (xy 0 -1.27)
+          (xy 1.27 -1.27)
+          (xy 0 -2.54)
+          (xy -1.27 -1.27)
+          (xy 0 -1.27))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "GND_1_1"
+      (pin power_in line
+        (at 0 0 270)
+        (length 0)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "Relay:SANYOU_SRD_Form_A"
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "K"
+      (at 8.89 3.81 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "SANYOU_SRD_Form_A"
+      (at 8.89 1.27 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Relay_THT:Relay_SPST_SANYOU_SRD_Series_Form_A"
+      (at 8.89 -1.27 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "Datasheet" "http://www.sanyourelay.ca/public/products/pdf/SRD.pdf"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Sanyo SRD relay, Single Pole Miniature Power Relay, Closing Contact"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "Single Pole Relay SPST"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_fp_filters" "Relay*SPST*SANYOU*SRD*Series*Form*A*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "SANYOU_SRD_Form_A_0_0"
+      (polyline
+        (pts
+          (xy 5.08 5.08)
+          (xy 5.08 2.54)
+          (xy 4.445 3.175)
+          (xy 5.08 3.81))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "SANYOU_SRD_Form_A_0_1"
+      (rectangle
+        (start -10.16 5.08)
+        (end 7.62 -5.08)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background)))
+      (rectangle
+        (start -8.255 1.905)
+        (end -1.905 -1.905)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -7.62 -1.905)
+          (xy -2.54 1.905))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -5.08 5.08)
+          (xy -5.08 1.905))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -5.08 -5.08)
+          (xy -5.08 -1.905))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -1.905 0)
+          (xy -1.27 0))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -0.635 0)
+          (xy 0 0))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0.635 0)
+          (xy 1.27 0))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 1.905 0)
+          (xy 2.54 0))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 3.175 0)
+          (xy 3.81 0))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 5.08 -2.54)
+          (xy 3.175 3.81))
+        (stroke
+          (width 0.508)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 5.08 -2.54)
+          (xy 5.08 -5.08))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "SANYOU_SRD_Form_A_1_1"
+      (pin passive line
+        (at -5.08 7.62 270)
+        (length 2.54)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "5"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -5.08 -7.62 90)
+        (length 2.54)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 5.08 7.62 270)
+        (length 2.54)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 5.08 -7.62 90)
+        (length 2.54)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "Diode:1N4007"
+    (pin_numbers
+      (hide yes))
+    (pin_names
+      (hide yes))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "D"
+      (at 0 2.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "1N4007"
+      (at 0 -2.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
+      (at 0 -4.445 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "http://www.vishay.com/docs/88503/1n4001.pdf"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "1000V 1A General Purpose Rectifier Diode, DO-41"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Sim.Device" "D"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Sim.Pins" "1=K 2=A"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "diode"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_fp_filters" "D*DO?41*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "1N4007_0_1"
+      (polyline
+        (pts
+          (xy -1.27 1.27)
+          (xy -1.27 -1.27))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 1.27 1.27)
+          (xy 1.27 -1.27)
+          (xy -1.27 0)
+          (xy 1.27 1.27))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 1.27 0)
+          (xy -1.27 0))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "1N4007_1_1"
+      (pin passive line
+        (at -3.81 0 0)
+        (length 2.54)
+        (name "K"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 3.81 0 180)
+        (length 2.54)
+        (name "A"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "Connector:Screw_Terminal_01x02"
+    (pin_names
+      (offset 1.016)
+      (hide yes))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "J"
+      (at 0 2.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "Screw_Terminal_01x02"
+      (at 0 -5.08 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "screw terminal"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_fp_filters" "TerminalBlock*:*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "Screw_Terminal_01x02_1_1"
+      (rectangle
+        (start -1.27 1.27)
+        (end 1.27 -3.81)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background)))
+      (polyline
+        (pts
+          (xy -0.5334 0.3302)
+          (xy 0.3302 -0.508))
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -0.5334 -2.2098)
+          (xy 0.3302 -3.048))
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -0.3556 0.508)
+          (xy 0.508 -0.3302))
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -0.3556 -2.032)
+          (xy 0.508 -2.8702))
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (circle
+        (center 0 0)
+        (radius 0.635)
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (circle
+        (center 0 -2.54)
+        (radius 0.635)
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (pin passive line
+        (at -5.08 0 0)
+        (length 3.81)
+        (name "Pin_1"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -5.08 -2.54 0)
+        (length 3.81)
+        (name "Pin_2"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "Device:R"
+    (pin_numbers
+      (hide yes))
+    (pin_names
+      (offset 0))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "R"
+      (at 2.032 0 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "R"
+      (at 0 0 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at -1.778 0 90)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "R res resistor"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_fp_filters" "R_*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "R_0_1"
+      (rectangle
+        (start -1.016 -2.54)
+        (end 1.016 2.54)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "R_1_1"
+      (pin passive line
+        (at 0 3.81 270)
+        (length 1.27)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0 -3.81 90)
+        (length 1.27)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "Transistor_BJT:BC337"
+    (pin_names
+      (offset 0)
+      (hide yes))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "Q"
+      (at 5.08 1.905 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "BC337"
+      (at 5.08 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+      (at 5.08 -1.905 0)
+      (effects
+        (font
+          (size 1.27 1.27)
+          (italic yes))
+        (justify left)
+        (hide yes)))
+    (property "Datasheet" "https://diotec.com/tl_files/diotec/files/pdf/datasheets/bc337.pdf"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)
+        (hide yes)))
+    (property "Description" "0.8A Ic, 45V Vce, NPN Transistor, TO-92"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "NPN Transistor"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "BC337_0_1"
+      (polyline
+        (pts
+          (xy -2.54 0)
+          (xy 0.635 0))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0.635 1.905)
+          (xy 0.635 -1.905))
+        (stroke
+          (width 0.508)
+          (type default))
+        (fill
+          (type none)))
+      (circle
+        (center 1.27 0)
+        (radius 2.8194)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "BC337_1_1"
+      (polyline
+        (pts
+          (xy 0.635 0.635)
+          (xy 2.54 2.54))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0.635 -0.635)
+          (xy 2.54 -2.54))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 1.27 -1.778)
+          (xy 1.778 -1.27)
+          (xy 2.286 -2.286)
+          (xy 1.27 -1.778))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type outline)))
+      (pin input line
+        (at -5.08 0 0)
+        (length 2.54)
+        (name "B"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 2.54 5.08 270)
+        (length 2.54)
+        (name "C"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 2.54 -5.08 90)
+        (length 2.54)
+        (name "E"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (property "ki_fp_filters" "TO?92*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (embedded_fonts no))
+(symbol "Device:Buzzer"
+    (pin_names
+      (offset 0.0254)
+      (hide yes))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "BZ"
+      (at 3.81 1.27 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "Buzzer"
+      (at 3.81 -1.27 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" ""
+      (at -0.635 2.54 90)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at -0.635 2.54 90)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Buzzer, polarized"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "quartz resonator ceramic"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_fp_filters" "*Buzzer*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "Buzzer_0_1"
+      (polyline
+        (pts
+          (xy -1.651 1.905)
+          (xy -1.143 1.905))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -1.397 2.159)
+          (xy -1.397 1.651))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (arc
+        (start 0 3.175)
+        (mid 3.1612 0)
+        (end 0 -3.175)
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0 3.175)
+          (xy 0 -3.175))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "Buzzer_1_1"
+      (pin passive line
+        (at -2.54 2.54 0)
+        (length 2.54)
+        (name "+"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -2.54 -2.54 0)
+        (length 2.54)
+        (name "-"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "power:+3V3"
+    (power)
+    (pin_numbers
+      (hide yes))
+    (pin_names
+      (offset 0)
+      (hide yes))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "#PWR"
+      (at 0 -3.81 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "+3V3"
+      (at 0 3.556 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Power symbol creates a global label with name \"+3V3\""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "global power"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "+3V3_0_1"
+      (polyline
+        (pts
+          (xy -0.762 1.27)
+          (xy 0 2.54))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0 2.54)
+          (xy 0.762 1.27))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0 0)
+          (xy 0 2.54))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "+3V3_1_1"
+      (pin power_in line
+        (at 0 0 90)
+        (length 0)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "Device:LED"
+    (pin_numbers
+      (hide yes))
+    (pin_names
+      (offset 1.016)
+      (hide yes))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "D"
+      (at 0 2.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "LED"
+      (at 0 -2.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Sim.Pins" "1=K 2=A"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "LED diode"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "LED_0_1"
+      (polyline
+        (pts
+          (xy -3.048 -0.762)
+          (xy -4.572 -2.286)
+          (xy -3.81 -2.286)
+          (xy -4.572 -2.286)
+          (xy -4.572 -1.524))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -1.778 -0.762)
+          (xy -3.302 -2.286)
+          (xy -2.54 -2.286)
+          (xy -3.302 -2.286)
+          (xy -3.302 -1.524))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -1.27 0)
+          (xy 1.27 0))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -1.27 -1.27)
+          (xy -1.27 1.27))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 1.27 -1.27)
+          (xy 1.27 1.27)
+          (xy -1.27 0)
+          (xy 1.27 -1.27))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "LED_1_1"
+      (pin passive line
+        (at -3.81 0 0)
+        (length 2.54)
+        (name "K"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 3.81 0 180)
+        (length 2.54)
+        (name "A"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "Connector_Generic:Conn_01x06"
+    (pin_names
+      (offset 1.016)
+      (hide yes))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "J"
+      (at 0 7.62 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "Conn_01x06"
+      (at 0 -10.16 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "connector"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_fp_filters" "Connector*:*_1x??_*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "Conn_01x06_1_1"
+      (rectangle
+        (start -1.27 6.35)
+        (end 1.27 -8.89)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background)))
+      (rectangle
+        (start -1.27 5.207)
+        (end 0 4.953)
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (rectangle
+        (start -1.27 2.667)
+        (end 0 2.413)
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (rectangle
+        (start -1.27 0.127)
+        (end 0 -0.127)
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (rectangle
+        (start -1.27 -2.413)
+        (end 0 -2.667)
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (rectangle
+        (start -1.27 -4.953)
+        (end 0 -5.207)
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (rectangle
+        (start -1.27 -7.493)
+        (end 0 -7.747)
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (pin passive line
+        (at -5.08 5.08 0)
+        (length 3.81)
+        (name "Pin_1"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -5.08 2.54 0)
+        (length 3.81)
+        (name "Pin_2"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -5.08 0 0)
+        (length 3.81)
+        (name "Pin_3"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -5.08 -2.54 0)
+        (length 3.81)
+        (name "Pin_4"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "4"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -5.08 -5.08 0)
+        (length 3.81)
+        (name "Pin_5"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "5"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -5.08 -7.62 0)
+        (length 3.81)
+        (name "Pin_6"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "6"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no))
+(symbol "Connector_Generic:Conn_01x04"
+    (pin_names
+      (offset 1.016)
+      (hide yes))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "J"
+      (at 0 5.08 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "Conn_01x04"
+      (at 0 -7.62 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_keywords" "connector"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "ki_fp_filters" "Connector*:*_1x??_*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (symbol "Conn_01x04_1_1"
+      (rectangle
+        (start -1.27 3.81)
+        (end 1.27 -6.35)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background)))
+      (rectangle
+        (start -1.27 2.667)
+        (end 0 2.413)
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (rectangle
+        (start -1.27 0.127)
+        (end 0 -0.127)
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (rectangle
+        (start -1.27 -2.413)
+        (end 0 -2.667)
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (rectangle
+        (start -1.27 -4.953)
+        (end 0 -5.207)
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (pin passive line
+        (at -5.08 2.54 0)
+        (length 3.81)
+        (name "Pin_1"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -5.08 0 0)
+        (length 3.81)
+        (name "Pin_2"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -5.08 -2.54 0)
+        (length 3.81)
+        (name "Pin_3"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -5.08 -5.08 0)
+        (length 3.81)
+        (name "Pin_4"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "4"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (embedded_fonts no)))
+(text "MAINS 230 V AC — input, fusing, 5 V supply" (exclude_from_sim no) (at 22.00 31.00 0) (effects (font (size 2.2 2.2) (bold yes)) (justify left)) (uuid "4bbf5c87-4da4-41c8-bcc0-75c1d6d80c85"))
+(rectangle (start 18.00 26.00) (end 205.00 112.00) (stroke (width 0.25) (type dash) (color 120 120 120 1)) (fill (type none)) (uuid "25e783ed-887b-4aea-87de-dd6df67eda0b"))
+(text "PUMP SWITCHING (mains contact)" (exclude_from_sim no) (at 214.00 31.00 0) (effects (font (size 2.2 2.2) (bold yes)) (justify left)) (uuid "3760a554-beab-479b-bf2d-cd49b540dd0c"))
+(rectangle (start 210.00 26.00) (end 310.00 112.00) (stroke (width 0.25) (type dash) (color 120 120 120 1)) (fill (type none)) (uuid "eb262511-f92e-4fa8-9976-b5e38a2c5cd3"))
+(symbol (lib_id "Connector:Screw_Terminal_01x03") (at 45.72 66.04 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c9281c5b-2b94-475d-944d-ee4f9e577305")
+ (property "Reference" "J1" (at 45.72 60.96 0) (effects (font (size 1.27 1.27))))
+ (property "Value" "MAINS IN L/N/(PE)" (at 45.72 71.12 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal" (at 45.72 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 45.72 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "4ce04d11-1f42-4a16-9abc-f6fff84d8ab7")) (pin "2" (uuid "c0f0d113-53df-4793-8cb6-9ddd6fe3778e")) (pin "3" (uuid "266d188f-fbcd-40f6-b6c8-c2de5b283710"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "J1") (unit 1)))))
+(wire (pts (xy 40.64 63.50) (xy 35.56 63.50)) (stroke (width 0) (type default)) (uuid "8879407e-222c-48a5-ac5c-9bad3d839c11"))
+(label "AC_L_IN" (at 35.56 63.50 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "042cf3ea-0340-4d03-b2df-26a821221da4"))
+(wire (pts (xy 40.64 66.04) (xy 35.56 66.04)) (stroke (width 0) (type default)) (uuid "4a64af78-7577-4b28-9c9a-53f6ba8ebfc3"))
+(label "AC_N" (at 35.56 66.04 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "251eec9f-3a54-4fe4-87b4-46fe14b4622f"))
+(no_connect (at 40.64 68.58) (uuid "8a5064c0-ee81-4bb1-949a-f9005cd78d90"))
+(text "J1.3 PE: unused on PCB —\nPE goes to DIN PE bar" (exclude_from_sim no) (at 24.00 82.00 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "4dde94f3-a988-4847-b65e-c474e0f5a6fc"))
+(symbol (lib_id "Device:Fuse") (at 78.74 66.04 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f088f663-62fb-45d4-9ba2-54c07ea42230")
+ (property "Reference" "F1" (at 81.28 64.77 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "T1A 5x20 (PF9 holder)" (at 81.28 67.31 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Fuse:Fuseholder_Clip-5x20mm_Littelfuse_111_Inline_P20.00x5.00mm_D1.05mm_Horizontal" (at 78.74 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 78.74 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "310603e4-f681-48da-8525-b6b51a620e92")) (pin "2" (uuid "1a3fa05a-ba29-4aa6-a095-1a24eb8a3214"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "F1") (unit 1)))))
+(wire (pts (xy 78.74 62.23) (xy 78.74 57.15)) (stroke (width 0) (type default)) (uuid "af4244b5-0aaf-4724-a330-d4ee9a2d75a9"))
+(label "AC_L_IN" (at 78.74 57.15 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "0ef36bfd-15fb-4010-9ce5-dd7fd2e90370"))
+(wire (pts (xy 78.74 69.85) (xy 78.74 74.93)) (stroke (width 0) (type default)) (uuid "15896ca9-61c8-421f-a629-680f8943d9b4"))
+(label "AC_L_F1" (at 78.74 74.93 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "654b6fde-f10a-476f-bf07-a25d77856ea8"))
+(symbol (lib_id "Device:Fuse") (at 109.22 66.04 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0298c499-c3e7-42bd-bb63-e2cb96166550")
+ (property "Reference" "F2" (at 111.76 64.77 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "T1A pump" (at 111.76 67.31 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Fuse:Fuseholder_Clip-5x20mm_Littelfuse_111_Inline_P20.00x5.00mm_D1.05mm_Horizontal" (at 109.22 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 109.22 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "d3b0af60-049f-40de-9e00-4708da21f5f7")) (pin "2" (uuid "f2b1c641-6a48-4354-96d2-2a1048289c6e"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "F2") (unit 1)))))
+(wire (pts (xy 109.22 62.23) (xy 109.22 57.15)) (stroke (width 0) (type default)) (uuid "cb7d93a7-0394-4f4d-9406-e91e372b0985"))
+(label "AC_L_IN" (at 109.22 57.15 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "e9841d91-c8d8-4e9f-a503-c85e64c3b681"))
+(wire (pts (xy 109.22 69.85) (xy 109.22 74.93)) (stroke (width 0) (type default)) (uuid "31ddf201-0f92-4839-a74a-573f574e718c"))
+(label "PUMP_L_F2" (at 109.22 74.93 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "cea16e69-b8b6-41c0-ab0a-015f1aaab54f"))
+(symbol (lib_id "Device:Varistor") (at 134.62 66.04 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3d021656-3b8e-410d-a6f9-abf063cec14b")
+ (property "Reference" "RV1" (at 137.16 64.77 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "ZOV10D431K" (at 137.16 67.31 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Varistor:RV_Disc_D12mm_W3.9mm_P7.5mm" (at 134.62 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 134.62 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "afe4885a-4e36-4c37-af95-a5f1891b5b87")) (pin "2" (uuid "8c410abf-7522-413a-8239-f334184e1b47"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "RV1") (unit 1)))))
+(wire (pts (xy 134.62 62.23) (xy 134.62 57.15)) (stroke (width 0) (type default)) (uuid "82782b6a-e9fb-4178-af36-aa28041b033b"))
+(label "AC_L_F1" (at 134.62 57.15 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "26ff2f68-f70f-4d51-9034-eb9720c5e68d"))
+(wire (pts (xy 134.62 69.85) (xy 134.62 74.93)) (stroke (width 0) (type default)) (uuid "9c65dc9d-601f-4f76-8fdb-82c63ec25983"))
+(label "AC_N" (at 134.62 74.93 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "456147d8-4584-4905-abc3-4f9b1aab8370"))
+(symbol (lib_id "brewrig:LH05-10B05") (at 177.80 66.04 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "aa1e608e-d7de-4840-80d7-f042c6fb5633")
+ (property "Reference" "U1" (at 177.80 60.96 0) (effects (font (size 1.27 1.27)) (justify bottom)))
+ (property "Value" "LH05-10B05 (5 V 1 A)" (at 177.80 71.12 0) (effects (font (size 1.27 1.27)) (justify top)))
+ (property "Footprint" "Converter_ACDC:Converter_ACDC_Hi-Link_HLK-PMxx" (at 177.80 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 177.80 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "2b54ae23-d37a-471b-8c2d-5f13e396668e")) (pin "2" (uuid "29b1cbd8-9f1b-4849-aa8b-353e4eef29d9")) (pin "3" (uuid "d9247a3c-7605-4c68-9bee-688d79b25cf2")) (pin "4" (uuid "5312ae0e-5947-4106-bb58-b65d7db69ed6"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "U1") (unit 1)))))
+(wire (pts (xy 166.37 64.77) (xy 158.75 64.77)) (stroke (width 0) (type default)) (uuid "5e5aa9fa-4f52-44ea-ade9-0c64da643849"))
+(label "AC_L_F1" (at 158.75 64.77 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "596c936b-a8c5-4fe8-9e9f-61573577f110"))
+(wire (pts (xy 166.37 67.31) (xy 158.75 67.31)) (stroke (width 0) (type default)) (uuid "4a3a5ddf-a731-4246-b8af-be85b7be0164"))
+(label "AC_N" (at 158.75 67.31 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "8fa0f8e0-f89b-49e4-a61b-d942562173b4"))
+(wire (pts (xy 189.23 64.77) (xy 191.77 64.77)) (stroke (width 0) (type default)) (uuid "cb057cfa-8b85-4c90-accf-3ccdb4463675"))
+(wire (pts (xy 191.77 64.77) (xy 191.77 59.69)) (stroke (width 0) (type default)) (uuid "ac73b4c5-2409-4e18-91ad-69e0d3a3159a"))
+(symbol (lib_id "power:+5V") (at 191.77 59.69 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "06fa995f-d8e8-443d-a030-3b42fed269ca")
+ (property "Reference" "#PWR001" (at 191.77 63.50 0) (effects (font (size 1.27 1.27))  (hide yes)))
+ (property "Value" "+5V" (at 191.77 54.69 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "" (at 191.77 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 191.77 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "353512e1-bf8c-492d-9ec5-94e6f930593f"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "#PWR001") (unit 1)))))
+(wire (pts (xy 189.23 67.31) (xy 191.77 67.31)) (stroke (width 0) (type default)) (uuid "dbefbee8-c056-444f-8868-fd2fe7aa4dfe"))
+(wire (pts (xy 191.77 67.31) (xy 191.77 72.39)) (stroke (width 0) (type default)) (uuid "31a13abc-7243-4fc6-b97d-a340e7d8f7d0"))
+(symbol (lib_id "power:GND") (at 191.77 72.39 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "71bf6a81-ed3d-46a8-88f5-3a3f92220e45")
+ (property "Reference" "#PWR002" (at 191.77 78.74 0) (effects (font (size 1.27 1.27))  (hide yes)))
+ (property "Value" "GND" (at 191.77 77.39 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "" (at 191.77 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 191.77 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "203a9788-1224-4fc9-b1af-3a1d51a61f67"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "#PWR002") (unit 1)))))
+(symbol (lib_id "Relay:SANYOU_SRD_Form_A") (at 238.76 71.12 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0c62023f-833c-43dd-92fd-e27b4aa0494f")
+ (property "Reference" "K1" (at 247.65 67.31 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "CLZ5S 5 V" (at 247.65 69.85 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Relay_THT:Relay_SPST_SANYOU_SRD_Series_Form_A" (at 238.76 71.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 238.76 71.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "5" (uuid "a8a6db7b-0474-4743-975b-63c04a92a182")) (pin "2" (uuid "c43297b8-9238-499a-a89d-c53467bfccf4")) (pin "3" (uuid "e73e25fb-8168-4fcd-8586-5b29f65f1fb7")) (pin "1" (uuid "6f78aa19-416e-4727-9393-b2ebdab3cfdc"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "K1") (unit 1)))))
+(wire (pts (xy 233.68 63.50) (xy 233.68 58.42)) (stroke (width 0) (type default)) (uuid "72b1a2da-099c-42af-a8dd-6e327b292cca"))
+(symbol (lib_id "power:+5V") (at 233.68 58.42 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "78d0c166-6576-43f7-988b-0a96e01f66d5")
+ (property "Reference" "#PWR003" (at 233.68 62.23 0) (effects (font (size 1.27 1.27))  (hide yes)))
+ (property "Value" "+5V" (at 233.68 53.42 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "" (at 233.68 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 233.68 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "426f3372-9664-484d-8c8a-73bdbbee5541"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "#PWR003") (unit 1)))))
+(wire (pts (xy 233.68 78.74) (xy 233.68 83.82)) (stroke (width 0) (type default)) (uuid "7b257197-04bd-4522-9cee-42104ecc53de"))
+(label "K1_COIL_LO" (at 233.68 83.82 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "e46e6993-915d-4935-8d46-29d54c0ad95a"))
+(wire (pts (xy 243.84 78.74) (xy 243.84 83.82)) (stroke (width 0) (type default)) (uuid "433f20f5-381e-482d-9428-a2aa808e915f"))
+(label "PUMP_L_F2" (at 243.84 83.82 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "ada576f1-eb51-4693-8ea4-b70b6d2ed386"))
+(wire (pts (xy 243.84 63.50) (xy 243.84 58.42)) (stroke (width 0) (type default)) (uuid "db73be98-f441-4815-9bb1-743ea849ed9a"))
+(label "PUMP_L_SW" (at 243.84 58.42 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "63f1b232-9345-4107-b8c3-7a4828799145"))
+(text "K1: verify CLZ5S pinout\nagainst SRD footprint" (exclude_from_sim no) (at 214.00 104.00 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "e656bfc1-50c1-4fd8-8a36-73d896723df0"))
+(symbol (lib_id "Diode:1N4007") (at 266.70 99.06 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "44582ca9-05d0-4333-b1a2-0c4f9f8e0a71")
+ (property "Reference" "D1" (at 266.70 96.52 0) (effects (font (size 1.27 1.27))))
+ (property "Value" "1N4007" (at 266.70 101.60 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal" (at 266.70 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 266.70 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "62723284-6dcc-4400-a489-12c6e199f89c")) (pin "2" (uuid "f437ab7e-0bc2-4467-a358-cd90302657b5"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "D1") (unit 1)))))
+(wire (pts (xy 262.89 99.06) (xy 260.35 99.06)) (stroke (width 0) (type default)) (uuid "a7f834ac-1d51-4de3-8152-6c5b2905c9de"))
+(wire (pts (xy 260.35 99.06) (xy 260.35 93.98)) (stroke (width 0) (type default)) (uuid "eca621df-74cf-491a-88b7-7b8955340a70"))
+(symbol (lib_id "power:+5V") (at 260.35 93.98 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "729dffbc-2abc-4d94-9d16-5b18839424c3")
+ (property "Reference" "#PWR004" (at 260.35 97.79 0) (effects (font (size 1.27 1.27))  (hide yes)))
+ (property "Value" "+5V" (at 260.35 88.98 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "" (at 260.35 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 260.35 93.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "6c2df373-6bb4-42ff-9c91-db51afdfb9d4"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "#PWR004") (unit 1)))))
+(wire (pts (xy 270.51 99.06) (xy 275.59 99.06)) (stroke (width 0) (type default)) (uuid "b6be362c-06a0-4435-8f7e-81556cf2d9c1"))
+(label "K1_COIL_LO" (at 275.59 99.06 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c3532ceb-5757-44e8-bcd3-e46872d4da86"))
+(symbol (lib_id "Connector:Screw_Terminal_01x02") (at 289.56 71.12 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e46762b2-d517-426c-b0ef-d6cc7f37f503")
+ (property "Reference" "J2" (at 289.56 68.58 0) (effects (font (size 1.27 1.27))))
+ (property "Value" "PUMP OUT L/N" (at 289.56 76.20 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal" (at 289.56 71.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 289.56 71.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "ebdc4662-202d-4572-8645-f872f017262b")) (pin "2" (uuid "a4517180-7b3a-4a5f-87f6-279f3c33cb9d"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "J2") (unit 1)))))
+(wire (pts (xy 284.48 71.12) (xy 279.40 71.12)) (stroke (width 0) (type default)) (uuid "3fb93bf7-78a9-419f-b498-f0c1ca5d37f9"))
+(label "PUMP_L_SW" (at 279.40 71.12 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "f81a33e0-5ec8-432f-85a4-d9233a4b40ed"))
+(wire (pts (xy 284.48 73.66) (xy 279.40 73.66)) (stroke (width 0) (type default)) (uuid "fb1cdcba-f19f-45ba-9b66-03bf6022b98e"))
+(label "AC_N" (at 279.40 73.66 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "c44452e8-a027-4942-a170-60302820104d"))
+(text "LOW VOLTAGE 5 V / 3.3 V — drivers" (exclude_from_sim no) (at 22.00 124.00 0) (effects (font (size 2.2 2.2) (bold yes)) (justify left)) (uuid "0272a6de-deb1-4195-8358-cf437a7f61bd"))
+(rectangle (start 18.00 119.00) (end 250.00 207.00) (stroke (width 0.25) (type dash) (color 120 120 120 1)) (fill (type none)) (uuid "1b76c874-98ed-4122-8e16-7c711b3568ae"))
+(text "SSR drive (5 V to SSR input)" (exclude_from_sim no) (at 26.00 131.00 0) (effects (font (size 1.6 1.6) (bold yes)) (justify left)) (uuid "9d04b28e-7c14-4ed7-8edf-f386e8fd0948"))
+(symbol (lib_id "Device:R") (at 27.94 160.02 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "00ca3777-6ed9-4c29-ab07-34b3c1de1713")
+ (property "Reference" "R2" (at 30.48 158.75 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "1k" (at 30.48 161.29 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 27.94 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 27.94 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "6c6eecb6-ec61-46a1-a302-179c2f68ac4a")) (pin "2" (uuid "146aa012-8171-4552-8557-0d2783bb1244"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "R2") (unit 1)))))
+(wire (pts (xy 27.94 156.21) (xy 27.94 151.13)) (stroke (width 0) (type default)) (uuid "aadc3217-af19-4250-b153-aaaa17bbe36f"))
+(label "SSR_GPIO" (at 27.94 151.13 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "7c6ef94f-e85b-4b10-a9f0-048e60e21999"))
+(wire (pts (xy 27.94 163.83) (xy 27.94 168.91)) (stroke (width 0) (type default)) (uuid "d09eee86-d67b-40d9-9bdf-fea625608ae1"))
+(label "Q1_B" (at 27.94 168.91 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "1b777cf3-721f-40c2-9952-c3a59cd12bd1"))
+(symbol (lib_id "Device:R") (at 43.18 187.96 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "bec02ad5-eb8e-479a-ae60-f30984b85699")
+ (property "Reference" "R6" (at 45.72 186.69 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "10k" (at 45.72 189.23 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 43.18 187.96 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 43.18 187.96 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "41f383be-4568-4075-bf64-e56d715dc765")) (pin "2" (uuid "c3b1056b-3262-4f0f-938a-9dc9d936b65a"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "R6") (unit 1)))))
+(wire (pts (xy 43.18 184.15) (xy 43.18 179.07)) (stroke (width 0) (type default)) (uuid "115ffbdd-9cc9-4f4f-b6db-82c9af717468"))
+(label "Q1_B" (at 43.18 179.07 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "760a745d-1419-4d08-8830-b287189f5578"))
+(wire (pts (xy 43.18 191.77) (xy 43.18 196.85)) (stroke (width 0) (type default)) (uuid "013dd87a-ecf4-4c4b-aec4-1ddcfd6e1b06"))
+(symbol (lib_id "power:GND") (at 43.18 196.85 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "f8851f24-2bff-4066-a964-222a256a027a")
+ (property "Reference" "#PWR005" (at 43.18 203.20 0) (effects (font (size 1.27 1.27))  (hide yes)))
+ (property "Value" "GND" (at 43.18 201.85 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "" (at 43.18 196.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 43.18 196.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "f0211eec-2b4d-4e63-b856-e998b0b2860b"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "#PWR005") (unit 1)))))
+(symbol (lib_id "Transistor_BJT:BC337") (at 66.04 172.72 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "820624b1-95de-40a0-871d-3a524c44594f")
+ (property "Reference" "Q1" (at 71.12 170.81 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "BC337" (at 71.12 172.72 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Package_TO_SOT_THT:TO-92_Inline" (at 66.04 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 66.04 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "2" (uuid "2e0d695f-18bd-42c6-8b4f-a9890c344116")) (pin "1" (uuid "030e5813-8aa7-4b7c-94b4-22f8de666b55")) (pin "3" (uuid "9a4166ee-4c9d-415c-8f95-4912b9ca5016"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "Q1") (unit 1)))))
+(wire (pts (xy 60.96 172.72) (xy 55.88 172.72)) (stroke (width 0) (type default)) (uuid "8dc00a20-a9ea-4049-b94a-55c9d11a1b12"))
+(label "Q1_B" (at 55.88 172.72 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "c5f1e1ab-d4bc-479e-87d6-58ef4ce92d0c"))
+(wire (pts (xy 68.58 167.64) (xy 68.58 162.56)) (stroke (width 0) (type default)) (uuid "b5eddc86-46f7-46ec-88b0-9128dd09185b"))
+(label "SSR_NEG" (at 68.58 162.56 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f2782def-9d62-4ff1-903e-b4842c13d4a9"))
+(wire (pts (xy 68.58 177.80) (xy 68.58 182.88)) (stroke (width 0) (type default)) (uuid "5ec6bade-5dca-4c7d-8b25-6a6dd3a1066e"))
+(symbol (lib_id "power:GND") (at 68.58 182.88 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "e9eb4267-3e43-4b7f-acdf-b527f92c071a")
+ (property "Reference" "#PWR006" (at 68.58 189.23 0) (effects (font (size 1.27 1.27))  (hide yes)))
+ (property "Value" "GND" (at 68.58 187.88 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "" (at 68.58 182.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 68.58 182.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "917408a5-21af-4f4e-97c7-1f6b285f59fb"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "#PWR006") (unit 1)))))
+(symbol (lib_id "Connector:Screw_Terminal_01x02") (at 91.44 160.02 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4a374a22-5e65-464e-968f-79da6c766157")
+ (property "Reference" "J3" (at 91.44 157.48 0) (effects (font (size 1.27 1.27))))
+ (property "Value" "TO SSR +/-" (at 91.44 165.10 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal" (at 91.44 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 91.44 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "30c3d936-b380-4cf3-859b-75d619e53627")) (pin "2" (uuid "d45cae40-978d-4cff-a3ff-6bfbd80a880f"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "J3") (unit 1)))))
+(wire (pts (xy 86.36 160.02) (xy 83.82 160.02)) (stroke (width 0) (type default)) (uuid "d7f2b898-9182-46fd-b1e4-34828ab50305"))
+(wire (pts (xy 83.82 160.02) (xy 83.82 154.94)) (stroke (width 0) (type default)) (uuid "67dd6c73-f5b9-4aec-962b-d23857769842"))
+(symbol (lib_id "power:+5V") (at 83.82 154.94 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "388f5aef-140f-444c-b1a7-4ec2f4253008")
+ (property "Reference" "#PWR007" (at 83.82 158.75 0) (effects (font (size 1.27 1.27))  (hide yes)))
+ (property "Value" "+5V" (at 83.82 149.94 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "" (at 83.82 154.94 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 83.82 154.94 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "10d2db61-dd15-4681-83e3-58ffe5d9ae3d"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "#PWR007") (unit 1)))))
+(wire (pts (xy 86.36 162.56) (xy 78.74 162.56)) (stroke (width 0) (type default)) (uuid "aa029938-6dde-4be8-aa10-639d9d2b043f"))
+(label "SSR_NEG" (at 78.74 162.56 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "4b4ba39b-83bc-4491-ac8a-3a1177281fcd"))
+(text "Pump relay coil drive" (exclude_from_sim no) (at 104.00 131.00 0) (effects (font (size 1.6 1.6) (bold yes)) (justify left)) (uuid "ccf1c53d-8019-47b5-913a-20634e372644"))
+(symbol (lib_id "Device:R") (at 104.14 160.02 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2700b0ff-709e-4f19-8054-4867310fb79e")
+ (property "Reference" "R3" (at 106.68 158.75 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "470" (at 106.68 161.29 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 104.14 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 104.14 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "79d12d77-784b-4317-9edf-39aaf039cacb")) (pin "2" (uuid "9df2d03b-4ce8-433b-a1b9-1020eb399704"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "R3") (unit 1)))))
+(wire (pts (xy 104.14 156.21) (xy 104.14 151.13)) (stroke (width 0) (type default)) (uuid "866e8d5c-f99b-43f4-9ace-eb27eb2be42c"))
+(label "PUMP_GPIO" (at 104.14 151.13 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "aac3c3fc-2e5b-43f9-a57e-16be1d111a53"))
+(wire (pts (xy 104.14 163.83) (xy 104.14 168.91)) (stroke (width 0) (type default)) (uuid "81cf3bfd-4557-4eb6-b9f3-19833e3e9513"))
+(label "Q2_B" (at 104.14 168.91 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "215d9cd3-5568-4aa0-8ad0-1ec280479156"))
+(symbol (lib_id "Device:R") (at 119.38 187.96 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "91744f17-c359-4cb1-84fa-6cce47ba9d09")
+ (property "Reference" "R7" (at 121.92 186.69 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "10k" (at 121.92 189.23 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 119.38 187.96 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 119.38 187.96 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "99f54e44-d454-490a-89db-f10e69e7c4c7")) (pin "2" (uuid "0beeceac-4676-4c7c-9373-8610337b6271"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "R7") (unit 1)))))
+(wire (pts (xy 119.38 184.15) (xy 119.38 179.07)) (stroke (width 0) (type default)) (uuid "358a249a-5a04-4c6f-88e2-c7ebf4f677f8"))
+(label "Q2_B" (at 119.38 179.07 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "599d74ae-2b2b-48db-a8b1-98d7a0af53b5"))
+(wire (pts (xy 119.38 191.77) (xy 119.38 196.85)) (stroke (width 0) (type default)) (uuid "7849c78b-9f3c-4891-84ae-6e2bb85e4720"))
+(symbol (lib_id "power:GND") (at 119.38 196.85 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "6a52de62-fca2-4c81-82d3-65819d19aa98")
+ (property "Reference" "#PWR008" (at 119.38 203.20 0) (effects (font (size 1.27 1.27))  (hide yes)))
+ (property "Value" "GND" (at 119.38 201.85 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "" (at 119.38 196.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 119.38 196.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "440bc079-5032-4386-bbcc-08a3ee35db66"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "#PWR008") (unit 1)))))
+(symbol (lib_id "Transistor_BJT:BC337") (at 142.24 172.72 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "331f47d2-2987-4993-a0a7-bdc3856595d8")
+ (property "Reference" "Q2" (at 147.32 170.81 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "BC337" (at 147.32 172.72 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Package_TO_SOT_THT:TO-92_Inline" (at 142.24 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 142.24 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "2" (uuid "3cdd116b-3e59-48c2-b1dd-a39f874718c5")) (pin "1" (uuid "83b58a49-edb8-4861-b78e-e0744d6cfaa8")) (pin "3" (uuid "907740a3-eacb-4543-be6b-94659592c299"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "Q2") (unit 1)))))
+(wire (pts (xy 137.16 172.72) (xy 132.08 172.72)) (stroke (width 0) (type default)) (uuid "8e0b3551-c550-4551-b1a3-038dc38aefbc"))
+(label "Q2_B" (at 132.08 172.72 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "cefa7379-256b-495f-89fb-47e17e1e0227"))
+(wire (pts (xy 144.78 167.64) (xy 144.78 162.56)) (stroke (width 0) (type default)) (uuid "aa9ce221-b22e-4d06-bf25-8a4378b45d60"))
+(label "K1_COIL_LO" (at 144.78 162.56 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "edc494b0-9204-4787-9a89-4e9435643cb6"))
+(wire (pts (xy 144.78 177.80) (xy 144.78 182.88)) (stroke (width 0) (type default)) (uuid "6b226d52-ce67-4e52-81fe-081fefb19957"))
+(symbol (lib_id "power:GND") (at 144.78 182.88 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "250d5c31-f9a4-4c81-88fb-979429d69509")
+ (property "Reference" "#PWR009" (at 144.78 189.23 0) (effects (font (size 1.27 1.27))  (hide yes)))
+ (property "Value" "GND" (at 144.78 187.88 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "" (at 144.78 182.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 144.78 182.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "e4478467-0cb5-40a7-90ba-1f47ca68a5ed"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "#PWR009") (unit 1)))))
+(text "Buzzer drive" (exclude_from_sim no) (at 172.00 131.00 0) (effects (font (size 1.6 1.6) (bold yes)) (justify left)) (uuid "5e8ecc15-14cb-498d-bc1b-baad99dc2dc6"))
+(symbol (lib_id "Device:R") (at 160.02 160.02 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5cb86c79-0e55-4edf-91ba-f2fcee427ae0")
+ (property "Reference" "R4" (at 162.56 158.75 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "1k" (at 162.56 161.29 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 160.02 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 160.02 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "11912f09-5957-4b74-a40e-b22033878bb0")) (pin "2" (uuid "27cbfece-1284-4be2-b66a-3ed1a4ea27c7"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "R4") (unit 1)))))
+(wire (pts (xy 160.02 156.21) (xy 160.02 151.13)) (stroke (width 0) (type default)) (uuid "8cba7acf-357a-46ea-987c-4634ab9e0342"))
+(label "BUZ_GPIO" (at 160.02 151.13 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c74777b5-7ed5-43bf-91e3-c2c7ca2e030b"))
+(wire (pts (xy 160.02 163.83) (xy 160.02 168.91)) (stroke (width 0) (type default)) (uuid "9bb88f0e-3845-444b-b814-50f01ef2dcd5"))
+(label "Q3_B" (at 160.02 168.91 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "c6b23906-396b-47d6-97bc-53399efd0500"))
+(symbol (lib_id "Device:R") (at 175.26 187.96 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "baa373bf-95d5-4b61-bca5-a5e4eea2d142")
+ (property "Reference" "R8" (at 177.80 186.69 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "10k" (at 177.80 189.23 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 175.26 187.96 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 175.26 187.96 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "1e8f25fc-86e7-467e-8b8a-b04ab3dfe7aa")) (pin "2" (uuid "3999f5ca-e448-4f5d-a85e-ad428270f861"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "R8") (unit 1)))))
+(wire (pts (xy 175.26 184.15) (xy 175.26 179.07)) (stroke (width 0) (type default)) (uuid "95513737-28fd-48f7-9a0e-2ee9530649ae"))
+(label "Q3_B" (at 175.26 179.07 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f58a4d4b-666f-4c5f-aeb5-222a5f259001"))
+(wire (pts (xy 175.26 191.77) (xy 175.26 196.85)) (stroke (width 0) (type default)) (uuid "e4f3deef-14ef-40bd-9ed6-2c471b86123b"))
+(symbol (lib_id "power:GND") (at 175.26 196.85 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "5ff55402-3c4a-4047-9895-2b4230e319d9")
+ (property "Reference" "#PWR010" (at 175.26 203.20 0) (effects (font (size 1.27 1.27))  (hide yes)))
+ (property "Value" "GND" (at 175.26 201.85 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "" (at 175.26 196.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 175.26 196.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "803a4866-e844-40ae-ae45-658386a2f875"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "#PWR010") (unit 1)))))
+(symbol (lib_id "Transistor_BJT:BC337") (at 198.12 172.72 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "44e9a586-b174-4355-95d9-ef1a557a4c5e")
+ (property "Reference" "Q3" (at 203.20 170.81 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "BC337" (at 203.20 172.72 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Package_TO_SOT_THT:TO-92_Inline" (at 198.12 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 198.12 172.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "2" (uuid "d95e0fae-3dd1-486a-b7ca-ad585a77c726")) (pin "1" (uuid "7de1e7d8-6152-4a85-ab66-5d132febdf85")) (pin "3" (uuid "bc9ad6cf-defa-4468-9b37-ece9b837688b"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "Q3") (unit 1)))))
+(wire (pts (xy 193.04 172.72) (xy 187.96 172.72)) (stroke (width 0) (type default)) (uuid "8af0e4c9-fbda-436e-bfa1-957a7c9bdcf5"))
+(label "Q3_B" (at 187.96 172.72 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "bf7b02ae-c49b-44b9-a7a4-69804e97afb2"))
+(wire (pts (xy 200.66 167.64) (xy 200.66 162.56)) (stroke (width 0) (type default)) (uuid "201884d0-8ebd-4ed6-bed0-4a4cd910b00f"))
+(label "BUZ_LO" (at 200.66 162.56 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6bdcaa06-7ef9-4662-923e-7e6347795d7c"))
+(wire (pts (xy 200.66 177.80) (xy 200.66 182.88)) (stroke (width 0) (type default)) (uuid "dfc675e5-5de7-4a08-a9a3-06034b2cec8a"))
+(symbol (lib_id "power:GND") (at 200.66 182.88 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "ebef9f6b-e4e9-4c32-8594-c6438fee703b")
+ (property "Reference" "#PWR011" (at 200.66 189.23 0) (effects (font (size 1.27 1.27))  (hide yes)))
+ (property "Value" "GND" (at 200.66 187.88 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "" (at 200.66 182.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 200.66 182.88 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "156a79f7-a7bb-49c4-96ac-8b82b1421c66"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "#PWR011") (unit 1)))))
+(symbol (lib_id "Device:Buzzer") (at 220.98 170.18 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "981b0bcd-19f2-454f-b76e-edfc885665d3")
+ (property "Reference" "BZ1" (at 224.79 168.91 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "DBX05 5 V" (at 224.79 171.45 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Buzzer_Beeper:Buzzer_12x9.5RM7.6" (at 220.98 170.18 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 220.98 170.18 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "e60c4eab-d2f7-47d4-88d8-75e849e49759")) (pin "2" (uuid "474244a5-883d-4090-8896-d160286039be"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "BZ1") (unit 1)))))
+(wire (pts (xy 218.44 167.64) (xy 215.90 167.64)) (stroke (width 0) (type default)) (uuid "04715f47-611b-4ba3-9174-25e8df883aad"))
+(wire (pts (xy 215.90 167.64) (xy 215.90 162.56)) (stroke (width 0) (type default)) (uuid "9d954c41-5328-4a4a-8707-0daf8838a610"))
+(symbol (lib_id "power:+5V") (at 215.90 162.56 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "6c11186c-b736-4f3e-951f-5fb2a72b22e0")
+ (property "Reference" "#PWR012" (at 215.90 166.37 0) (effects (font (size 1.27 1.27))  (hide yes)))
+ (property "Value" "+5V" (at 215.90 157.56 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "" (at 215.90 162.56 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 215.90 162.56 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "8337e951-d6f6-4fbf-ab06-8eda26c8ea36"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "#PWR012") (unit 1)))))
+(wire (pts (xy 218.44 172.72) (xy 213.36 172.72)) (stroke (width 0) (type default)) (uuid "6ad58f5f-3205-49ff-bec5-882d69c45e65"))
+(label "BUZ_LO" (at 213.36 172.72 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "6431203a-2542-46cb-9f37-96f5a692a942"))
+(symbol (lib_id "Diode:1N4007") (at 215.90 193.04 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "58988836-c182-404e-8990-c29a1098331d")
+ (property "Reference" "D2" (at 215.90 190.50 0) (effects (font (size 1.27 1.27))))
+ (property "Value" "1N4007" (at 215.90 195.58 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal" (at 215.90 193.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 215.90 193.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "3a95c15a-7e51-4310-a54e-f5a45216f53d")) (pin "2" (uuid "a78adb63-1f0b-4dab-8151-3bd4df2a171e"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "D2") (unit 1)))))
+(wire (pts (xy 212.09 193.04) (xy 209.55 193.04)) (stroke (width 0) (type default)) (uuid "ab3275b1-1b31-4b98-ad5f-78976c717a99"))
+(wire (pts (xy 209.55 193.04) (xy 209.55 187.96)) (stroke (width 0) (type default)) (uuid "3fba1d85-4b1b-41f3-bf29-07cef0355001"))
+(symbol (lib_id "power:+5V") (at 209.55 187.96 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "7112fbfa-3408-4bd2-b951-f4c96d969340")
+ (property "Reference" "#PWR013" (at 209.55 191.77 0) (effects (font (size 1.27 1.27))  (hide yes)))
+ (property "Value" "+5V" (at 209.55 182.96 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "" (at 209.55 187.96 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 209.55 187.96 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "3da6571e-eacc-496b-9fc9-12dcc1cfaeaf"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "#PWR013") (unit 1)))))
+(wire (pts (xy 219.71 193.04) (xy 224.79 193.04)) (stroke (width 0) (type default)) (uuid "5278b2cf-8608-4685-858c-2d9d69075a39"))
+(label "BUZ_LO" (at 224.79 193.04 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "df4a4d20-3c1d-4809-9bae-07ab59403a3e"))
+(text "CONTROLLER — D1 Mini ESP32" (exclude_from_sim no) (at 264.00 124.00 0) (effects (font (size 2.2 2.2) (bold yes)) (justify left)) (uuid "e0501662-a71f-4420-bc4d-0795955aaa0c"))
+(rectangle (start 258.00 119.00) (end 405.00 207.00) (stroke (width 0.25) (type dash) (color 120 120 120 1)) (fill (type none)) (uuid "1573b176-0cda-4d54-8c51-9ca494e1e04c"))
+(symbol (lib_id "brewrig:D1_Mini_ESP32") (at 304.80 162.56 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "62f5e3d6-d08f-4803-b8e0-1c264288c135")
+ (property "Reference" "A1" (at 304.80 147.32 0) (effects (font (size 1.27 1.27)) (justify bottom)))
+ (property "Value" "D1 Mini ESP32 (Brautomat32 D-labels)" (at 304.80 177.80 0) (effects (font (size 1.27 1.27)) (justify top)))
+ (property "Footprint" "" (at 304.80 162.56 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 304.80 162.56 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "51ba518f-2e4f-4c86-b8b9-37e4b056a9e9")) (pin "2" (uuid "c012e396-fed5-46c3-b3f4-fa9de8488315")) (pin "3" (uuid "04a676a9-7ec5-4877-819c-d9ef463855ca")) (pin "10" (uuid "d55b7df5-26f2-4fd1-acc0-68fd723bf828")) (pin "11" (uuid "f2ad6fe5-21b2-4737-844c-71fd31f4746a")) (pin "12" (uuid "d74cdb63-2abf-4ef6-a911-51a5e33bf855")) (pin "13" (uuid "21a779b2-d4c9-48cd-82df-8d7cf61765fd")) (pin "14" (uuid "8f7f663b-675f-4f43-a217-c0537f0bb0be")) (pin "15" (uuid "3db732ba-8699-461c-9bb1-ba9de8177c2a")) (pin "16" (uuid "46e21c21-30ed-4b77-86f0-965a2e11c2b1")) (pin "17" (uuid "bf6fa2c6-ab62-4b83-80a0-489c523e542d")) (pin "18" (uuid "68daacd9-2173-48ff-9468-0dd3f619ddb9")) (pin "19" (uuid "25dd0094-a2e4-480b-8cec-3323d97632dd"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "A1") (unit 1)))))
+(wire (pts (xy 287.02 151.13) (xy 284.48 151.13)) (stroke (width 0) (type default)) (uuid "e0487e44-964d-4a8a-b36c-15eac3e60266"))
+(wire (pts (xy 284.48 151.13) (xy 284.48 146.05)) (stroke (width 0) (type default)) (uuid "afc2c01a-4196-47c5-9295-53e8bb517686"))
+(symbol (lib_id "power:+5V") (at 284.48 146.05 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "9780f949-ef7e-4e67-a0b0-41b07f2ffb61")
+ (property "Reference" "#PWR014" (at 284.48 149.86 0) (effects (font (size 1.27 1.27))  (hide yes)))
+ (property "Value" "+5V" (at 284.48 141.05 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "" (at 284.48 146.05 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 284.48 146.05 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "a8d61e3a-9e37-4a33-9f68-bdb3647ba441"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "#PWR014") (unit 1)))))
+(wire (pts (xy 287.02 153.67) (xy 276.86 153.67)) (stroke (width 0) (type default)) (uuid "547ddb32-51c3-4c7d-ac25-40f3494eaf46"))
+(wire (pts (xy 276.86 153.67) (xy 276.86 146.05)) (stroke (width 0) (type default)) (uuid "655fdf9f-1335-4bc1-9bbf-128eea9848dd"))
+(symbol (lib_id "power:+3V3") (at 276.86 146.05 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "30385759-f194-4aeb-802b-bcb137613245")
+ (property "Reference" "#PWR015" (at 276.86 149.86 0) (effects (font (size 1.27 1.27))  (hide yes)))
+ (property "Value" "+3V3" (at 276.86 141.05 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "" (at 276.86 146.05 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 276.86 146.05 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "020b8bff-5c14-47d2-b80d-04620c48e2b2"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "#PWR015") (unit 1)))))
+(wire (pts (xy 287.02 158.75) (xy 284.48 158.75)) (stroke (width 0) (type default)) (uuid "958de3e3-765d-438c-a02e-ba820103d588"))
+(wire (pts (xy 284.48 158.75) (xy 284.48 163.83)) (stroke (width 0) (type default)) (uuid "65a71c27-08d9-4e9b-8a60-c7afbff00355"))
+(symbol (lib_id "power:GND") (at 284.48 163.83 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "05f4d53c-6e6e-40b7-b9cf-2e48bccd5aa1")
+ (property "Reference" "#PWR016" (at 284.48 170.18 0) (effects (font (size 1.27 1.27))  (hide yes)))
+ (property "Value" "GND" (at 284.48 168.83 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "" (at 284.48 163.83 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 284.48 163.83 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "acd40f62-a8f1-46fa-84ff-4657cfdfbc5f"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "#PWR016") (unit 1)))))
+(wire (pts (xy 322.58 151.13) (xy 327.66 151.13)) (stroke (width 0) (type default)) (uuid "0a659799-a4dd-460e-82cc-c5e393b019af"))
+(label "PUMP_GPIO" (at 327.66 151.13 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c0f2788e-6193-4ca8-8133-3c8f99627296"))
+(wire (pts (xy 322.58 153.67) (xy 327.66 153.67)) (stroke (width 0) (type default)) (uuid "9573a331-d19f-4c62-82ef-d6ac49d7fccd"))
+(label "NX_RX" (at 327.66 153.67 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ddc490fa-ce14-4ac9-aecb-e18a918e9786"))
+(wire (pts (xy 322.58 156.21) (xy 327.66 156.21)) (stroke (width 0) (type default)) (uuid "498edf22-0127-49d9-bdde-78d80d6f11e5"))
+(label "NX_TX" (at 327.66 156.21 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9aaffa76-0a42-4219-934e-0e56468b98fa"))
+(wire (pts (xy 322.58 158.75) (xy 327.66 158.75)) (stroke (width 0) (type default)) (uuid "d32ebb89-7150-4cfb-b7d6-bacd24e78ab3"))
+(label "OW_DATA" (at 327.66 158.75 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4df5ed7f-8857-479d-b9a9-8ebc57a74d66"))
+(wire (pts (xy 322.58 161.29) (xy 327.66 161.29)) (stroke (width 0) (type default)) (uuid "bb58fecf-8fad-4d68-b2ee-3b91dbcd025d"))
+(label "SSR_GPIO" (at 327.66 161.29 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "51e325b7-91ef-4237-a7a1-d515fef22f3e"))
+(wire (pts (xy 322.58 163.83) (xy 327.66 163.83)) (stroke (width 0) (type default)) (uuid "60fdbcfa-fc95-47a0-8dd0-19905e2c2b7b"))
+(label "BUZ_GPIO" (at 327.66 163.83 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9c55396f-534b-47bd-ae5a-a6f015b2a675"))
+(wire (pts (xy 322.58 166.37) (xy 327.66 166.37)) (stroke (width 0) (type default)) (uuid "2651fc40-0a71-4b97-8984-acc64ac566ac"))
+(label "SPI_SCLK" (at 327.66 166.37 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9e4456cb-9879-4510-a2a5-1e05dbb82a40"))
+(wire (pts (xy 322.58 168.91) (xy 327.66 168.91)) (stroke (width 0) (type default)) (uuid "7bbc71de-a53a-4d61-a26d-595de5d7f4f8"))
+(label "SPI_MISO" (at 327.66 168.91 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2d411cc7-07e4-44bd-ade2-36569a1684ec"))
+(wire (pts (xy 322.58 171.45) (xy 327.66 171.45)) (stroke (width 0) (type default)) (uuid "fd6f095b-1d05-4a54-8f3b-b77ac07a211d"))
+(label "SPI_MOSI" (at 327.66 171.45 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f21f8f36-3a5f-4148-a094-dbb3dcc8e7aa"))
+(wire (pts (xy 322.58 173.99) (xy 327.66 173.99)) (stroke (width 0) (type default)) (uuid "82c01513-229e-4529-865e-c76ea6b82cc2"))
+(label "SPI_CS0" (at 327.66 173.99 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "22fc0dbe-7053-4c73-a8e7-4c9935838c3a"))
+(symbol (lib_id "Device:R") (at 370.84 149.86 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "cc391292-ac0c-48fa-81d9-7e0ebb25951d")
+ (property "Reference" "R9" (at 373.38 148.59 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "1k" (at 373.38 151.13 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 370.84 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 370.84 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "8d2ff785-9f3b-4f26-b6e0-dd13690c3d6e")) (pin "2" (uuid "1ba13ccc-c91f-49d0-a8b2-8fc029d4cd92"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "R9") (unit 1)))))
+(wire (pts (xy 370.84 146.05) (xy 370.84 140.97)) (stroke (width 0) (type default)) (uuid "5709da4f-a455-4097-a81f-2d285725adf7"))
+(symbol (lib_id "power:+5V") (at 370.84 140.97 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "ff27397b-ee0a-4b21-86a3-d455946d49d4")
+ (property "Reference" "#PWR017" (at 370.84 144.78 0) (effects (font (size 1.27 1.27))  (hide yes)))
+ (property "Value" "+5V" (at 370.84 135.97 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "" (at 370.84 140.97 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 370.84 140.97 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "c42e4a9f-deb0-4c2c-8cce-d8336a54446e"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "#PWR017") (unit 1)))))
+(wire (pts (xy 370.84 153.67) (xy 370.84 158.75)) (stroke (width 0) (type default)) (uuid "2622ac65-6471-4ab5-831a-81e961385841"))
+(label "LED_A" (at 370.84 158.75 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "13b1a3ec-4a1e-4532-9a68-983083eb25f9"))
+(symbol (lib_id "Device:LED") (at 381.00 180.34 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c7ae101c-5e9b-47be-bf0b-eb0a647b5238")
+ (property "Reference" "LED1" (at 381.00 177.80 0) (effects (font (size 1.27 1.27))))
+ (property "Value" "Power LED" (at 381.00 184.84 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "LED_THT:LED_D3.0mm" (at 381.00 180.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 381.00 180.34 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "d46de266-2256-4b20-b120-94457f4e41ca")) (pin "2" (uuid "6fd4fdce-6109-4bb2-bdd2-b8e16d68ad54"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "LED1") (unit 1)))))
+(wire (pts (xy 377.19 180.34) (xy 374.65 180.34)) (stroke (width 0) (type default)) (uuid "4a28bc84-8775-46e8-9bcd-ea39aaf9dc2f"))
+(wire (pts (xy 374.65 180.34) (xy 374.65 185.42)) (stroke (width 0) (type default)) (uuid "4d9fa019-5144-4f6b-a147-1bdff0a7988c"))
+(symbol (lib_id "power:GND") (at 374.65 185.42 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "c3e63781-11d0-44f1-b260-202f56e10bd9")
+ (property "Reference" "#PWR018" (at 374.65 191.77 0) (effects (font (size 1.27 1.27))  (hide yes)))
+ (property "Value" "GND" (at 374.65 190.42 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "" (at 374.65 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 374.65 185.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "0b561df9-0bd6-4391-b94e-b66ec0aa53a0"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "#PWR018") (unit 1)))))
+(wire (pts (xy 384.81 180.34) (xy 389.89 180.34)) (stroke (width 0) (type default)) (uuid "c4869f3c-c3c6-4131-9d44-7a410e216422"))
+(label "LED_A" (at 389.89 180.34 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d9425dfe-cfe5-45a6-8a1a-1f507cf14c27"))
+(text "SENSORS & DISPLAY (3.3 V logic)" (exclude_from_sim no) (at 22.00 218.00 0) (effects (font (size 2.2 2.2) (bold yes)) (justify left)) (uuid "d3ea0541-1ea2-4977-b1d5-5638824f2668"))
+(rectangle (start 18.00 213.00) (end 232.00 277.00) (stroke (width 0.25) (type dash) (color 120 120 120 1)) (fill (type none)) (uuid "b09ff45b-87a1-4bfe-873f-88240aa0790c"))
+(symbol (lib_id "Connector:Screw_Terminal_01x03") (at 48.26 243.84 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b065870e-3d3a-422f-af10-d0d62d740960")
+ (property "Reference" "J4" (at 48.26 238.76 0) (effects (font (size 1.27 1.27))))
+ (property "Value" "DS18B20 probe (VDD/DQ/GND)" (at 48.26 248.92 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal" (at 48.26 243.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 48.26 243.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "af58866c-e467-408c-ab43-6265e9bcbac1")) (pin "2" (uuid "fcf8e7f0-bd2c-4bad-9cd1-56e125227408")) (pin "3" (uuid "f360280e-2f8b-4841-a4b3-c45a64b69d88"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "J4") (unit 1)))))
+(wire (pts (xy 43.18 241.30) (xy 40.64 241.30)) (stroke (width 0) (type default)) (uuid "4ef52a36-765a-4598-8ac1-802c4e116ee6"))
+(wire (pts (xy 40.64 241.30) (xy 40.64 236.22)) (stroke (width 0) (type default)) (uuid "c32e1bde-fd79-45be-abf1-916aa02eff11"))
+(symbol (lib_id "power:+3V3") (at 40.64 236.22 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "e7c1dd6f-53d5-4752-a4df-47a0b92b5c0d")
+ (property "Reference" "#PWR019" (at 40.64 240.03 0) (effects (font (size 1.27 1.27))  (hide yes)))
+ (property "Value" "+3V3" (at 40.64 231.22 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "" (at 40.64 236.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 40.64 236.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "d82178f2-78a2-4279-bb38-4971245539b3"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "#PWR019") (unit 1)))))
+(wire (pts (xy 43.18 243.84) (xy 33.02 243.84)) (stroke (width 0) (type default)) (uuid "ee1d23d5-074a-440a-bd03-e7b9c3564add"))
+(label "OW_DATA" (at 33.02 243.84 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "dd51f4fe-4292-4105-856d-b5d8416e696b"))
+(wire (pts (xy 43.18 246.38) (xy 40.64 246.38)) (stroke (width 0) (type default)) (uuid "0d18d698-33a5-4ed6-adab-581695e7aaf4"))
+(wire (pts (xy 40.64 246.38) (xy 40.64 251.46)) (stroke (width 0) (type default)) (uuid "1a3d485f-7b6e-493b-8da4-e10879c7fb13"))
+(symbol (lib_id "power:GND") (at 40.64 251.46 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "73443fff-a335-44c9-be42-5bd614c99b95")
+ (property "Reference" "#PWR020" (at 40.64 257.81 0) (effects (font (size 1.27 1.27))  (hide yes)))
+ (property "Value" "GND" (at 40.64 256.46 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "" (at 40.64 251.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 40.64 251.46 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "eb614817-7bc9-408b-88fe-e9eeae080574"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "#PWR020") (unit 1)))))
+(symbol (lib_id "Device:R") (at 78.74 243.84 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2731a04f-d22c-4ac5-ad7f-9d5641284cc1")
+ (property "Reference" "R1" (at 81.28 242.57 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Value" "4k7 pull-up" (at 81.28 245.11 0) (effects (font (size 1.27 1.27)) (justify left)))
+ (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal" (at 78.74 243.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 78.74 243.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "d17d2895-02ff-43fb-b0af-37e510f838fa")) (pin "2" (uuid "cd999a10-3b90-44fd-9104-a697e41edc02"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "R1") (unit 1)))))
+(wire (pts (xy 78.74 240.03) (xy 78.74 234.95)) (stroke (width 0) (type default)) (uuid "0422cdb2-f743-4a0c-bd86-52d18fe541b1"))
+(symbol (lib_id "power:+3V3") (at 78.74 234.95 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "dcbcbc01-2a8a-4451-bdc9-b9c7c1616ff8")
+ (property "Reference" "#PWR021" (at 78.74 238.76 0) (effects (font (size 1.27 1.27))  (hide yes)))
+ (property "Value" "+3V3" (at 78.74 229.95 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "" (at 78.74 234.95 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 78.74 234.95 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "07e83606-20a4-4ab0-88ba-eb431d701b8a"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "#PWR021") (unit 1)))))
+(wire (pts (xy 78.74 247.65) (xy 78.74 252.73)) (stroke (width 0) (type default)) (uuid "1c02320c-4e41-4e6e-8839-6c115434d508"))
+(label "OW_DATA" (at 78.74 252.73 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "fff22d53-10ec-4695-9d5d-737e4cb51314"))
+(symbol (lib_id "Connector_Generic:Conn_01x06") (at 149.86 243.84 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e4318031-a86c-492a-8ccf-5afb0a2192d3")
+ (property "Reference" "J5" (at 149.86 236.22 0) (effects (font (size 1.27 1.27))))
+ (property "Value" "MAX31865 PT100 (optional) 3V3/CLK/SDO/SDI/CS/GND" (at 149.86 254.00 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical" (at 149.86 243.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 149.86 243.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "f91137bc-bf1d-407e-bbdb-3a67bb58433e")) (pin "2" (uuid "dc0f5ec7-13af-42e2-b2b8-ec2e55c75dd1")) (pin "3" (uuid "d84536e8-3137-4c1c-860b-4d6016ae8c9f")) (pin "4" (uuid "60bcb448-f627-4a0c-88a0-a5199f8757c6")) (pin "5" (uuid "0a5ecb08-5c63-42eb-a2e1-d9735c615d0a")) (pin "6" (uuid "641074c6-9464-4d1b-993e-bc1082c43fa9"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "J5") (unit 1)))))
+(wire (pts (xy 144.78 238.76) (xy 142.24 238.76)) (stroke (width 0) (type default)) (uuid "a9488bf4-7b8e-4043-a70f-23c3d5751b14"))
+(wire (pts (xy 142.24 238.76) (xy 142.24 233.68)) (stroke (width 0) (type default)) (uuid "bbebbd87-d20c-472f-b397-316e419b6590"))
+(symbol (lib_id "power:+3V3") (at 142.24 233.68 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "34216350-ff37-47de-8ce2-e1dc6a305440")
+ (property "Reference" "#PWR022" (at 142.24 237.49 0) (effects (font (size 1.27 1.27))  (hide yes)))
+ (property "Value" "+3V3" (at 142.24 228.68 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "" (at 142.24 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 142.24 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "7aa57393-ac74-4e8b-95bb-2bd89b3266a6"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "#PWR022") (unit 1)))))
+(wire (pts (xy 144.78 251.46) (xy 142.24 251.46)) (stroke (width 0) (type default)) (uuid "ddf9c716-7fe3-4d89-ad18-4ac29e60039f"))
+(wire (pts (xy 142.24 251.46) (xy 142.24 256.54)) (stroke (width 0) (type default)) (uuid "f28f6177-5c79-44dc-9361-656bbc1cc243"))
+(symbol (lib_id "power:GND") (at 142.24 256.54 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "fede98e7-12c2-4e0a-bcbb-29e4ec3d8a86")
+ (property "Reference" "#PWR023" (at 142.24 262.89 0) (effects (font (size 1.27 1.27))  (hide yes)))
+ (property "Value" "GND" (at 142.24 261.54 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "" (at 142.24 256.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 142.24 256.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "15afe8ce-c810-42ba-81db-689a169241ee"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "#PWR023") (unit 1)))))
+(wire (pts (xy 144.78 241.30) (xy 137.16 241.30)) (stroke (width 0) (type default)) (uuid "beebc84d-bb08-4fb3-b03f-1f2d2bf61b8f"))
+(label "SPI_SCLK" (at 137.16 241.30 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "1531c406-42db-45d9-9ab3-583213b2e093"))
+(wire (pts (xy 144.78 243.84) (xy 137.16 243.84)) (stroke (width 0) (type default)) (uuid "3e1d7db2-e069-4c20-9eca-5a6e62a24f51"))
+(label "SPI_MISO" (at 137.16 243.84 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "363e7d18-7bf2-4630-90c4-fd16e7f2c52d"))
+(wire (pts (xy 144.78 246.38) (xy 137.16 246.38)) (stroke (width 0) (type default)) (uuid "d1d9fe65-099f-4c75-8f68-6327fc57f94b"))
+(label "SPI_MOSI" (at 137.16 246.38 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "d6bc3f58-9be6-4ef0-9b3e-ed57ad83ebec"))
+(wire (pts (xy 144.78 248.92) (xy 137.16 248.92)) (stroke (width 0) (type default)) (uuid "a26e9279-5f1b-432b-997b-2d9b98a2fbc2"))
+(label "SPI_CS0" (at 137.16 248.92 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "7e5072ba-49b4-4cc6-8e33-d807a52e9ef9"))
+(symbol (lib_id "Connector_Generic:Conn_01x04") (at 210.82 243.84 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ae45e89a-a7d6-471b-a3ab-6e3483843e1e")
+ (property "Reference" "J6" (at 210.82 238.76 0) (effects (font (size 1.27 1.27))))
+ (property "Value" "Nextion 5V/TX/RX/GND (optional)" (at 210.82 251.46 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical" (at 210.82 243.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 210.82 243.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "b12657db-029e-469f-93ec-467580854c9d")) (pin "2" (uuid "af0a8423-66b7-415d-b1b6-a1c389e48826")) (pin "3" (uuid "7bee0e91-5d55-4f3f-bf32-edd04c65876e")) (pin "4" (uuid "69d51840-ebfc-4b61-b622-3ae64a3e2efa"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "J6") (unit 1)))))
+(wire (pts (xy 205.74 241.30) (xy 203.20 241.30)) (stroke (width 0) (type default)) (uuid "b937ad90-6090-4811-b1ca-4b0d101658b6"))
+(wire (pts (xy 203.20 241.30) (xy 203.20 236.22)) (stroke (width 0) (type default)) (uuid "c8cc0487-92d6-47ed-a047-c79b0687ebcb"))
+(symbol (lib_id "power:+5V") (at 203.20 236.22 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "05c665e5-1e66-47e1-9f07-b27642784daa")
+ (property "Reference" "#PWR024" (at 203.20 240.03 0) (effects (font (size 1.27 1.27))  (hide yes)))
+ (property "Value" "+5V" (at 203.20 231.22 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "" (at 203.20 236.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 203.20 236.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "551f78b2-4e2a-4bed-91bf-59aa5bdf2f38"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "#PWR024") (unit 1)))))
+(wire (pts (xy 205.74 243.84) (xy 198.12 243.84)) (stroke (width 0) (type default)) (uuid "99e120f0-bd5a-4cc7-9d34-1bd62b9fe0f6"))
+(label "NX_TX" (at 198.12 243.84 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "990abc93-2bfc-43e5-b8fc-cff15803a9f0"))
+(wire (pts (xy 205.74 246.38) (xy 198.12 246.38)) (stroke (width 0) (type default)) (uuid "93e5b7d7-9baa-46ee-ae13-9e79dca7b15e"))
+(label "NX_RX" (at 198.12 246.38 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "81f77aaf-e419-47d4-9ed3-a823eb973174"))
+(wire (pts (xy 205.74 248.92) (xy 203.20 248.92)) (stroke (width 0) (type default)) (uuid "ebf4eb62-dc47-435b-b1c9-434e003670be"))
+(wire (pts (xy 203.20 248.92) (xy 203.20 254.00)) (stroke (width 0) (type default)) (uuid "5730a737-2ee3-4f30-8314-61d896140703"))
+(symbol (lib_id "power:GND") (at 203.20 254.00 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "9db61ec3-8b35-437a-920a-9e8da9c4e599")
+ (property "Reference" "#PWR025" (at 203.20 260.35 0) (effects (font (size 1.27 1.27))  (hide yes)))
+ (property "Value" "GND" (at 203.20 259.00 0) (effects (font (size 1.27 1.27))))
+ (property "Footprint" "" (at 203.20 254.00 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (property "Datasheet" "~" (at 203.20 254.00 0) (effects (font (size 1.27 1.27)) (hide yes)))
+ (pin "1" (uuid "9a78b49b-a164-442d-8ee1-4fca31d62642"))
+ (instances (project "brewrig-controller" (path "/81587260-3004-4125-9792-07a3a141835b" (reference "#PWR025") (unit 1)))))
+(text "Notes:\n- D1 Mini symbol shows only the pins this design uses.\n- Nextion TX/RX direction: verify against Brautomat32 wiring page.\n- J5/J6 pin order follows module headers (power on the ends)." (exclude_from_sim no) (at 24.00 263.00 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "8d63d2dd-4530-414a-923d-92eacef756e3"))
+ (sheet_instances (path "/" (page "1")))
+ (embedded_fonts no))
