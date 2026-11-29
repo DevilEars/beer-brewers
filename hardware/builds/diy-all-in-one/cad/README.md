@@ -2,7 +2,7 @@
 
 This is a first-pass set of 3D models, dimensioned drawings and KiCad schematics for the DIY all-in-one rig. Shapes are approximate. Do not treat these files as a manufacturing pack, and do not use them in place of the plan specs.
 
-The older SVG drawings in `../assets/` and the plan `spec.md` files are unchanged. The pinouts in those specs were not updated to the reordered J5/J6 connectors on the KiCad schematics.
+The older SVG drawings in `../assets/` are unchanged. The from-scratch `spec.md` pinouts for J5 and J6 have been updated to match the reordered connectors on the KiCad schematic (see the [electronics engineer review pack](../review/README.md)).
 
 ## Previews
 
@@ -41,7 +41,6 @@ Schematics:
 - Hero renders leave the rigs small in the frame.
 - Two labels on the from-scratch exploded view point at hidden parts.
 - The pump cable is short.
-- Plan `spec.md` pinouts do not match the reordered J5/J6 on the KiCad schematics.
 
 ## Layout
 

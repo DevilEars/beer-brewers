@@ -8,6 +8,8 @@ This folder holds three ways to build a Grainfather-style **single-vessel recirc
 
 > [!WARNING]
 > These are design documents, not wiring certificates. Every plan has a South African electrical safety section (RCD, earthing, SANS 10142-1). **Any mains work you build must be checked and signed off by a licensed electrician before first use.** Nothing here has been bought, built or tested.
+>
+> A one-pass pack for an electronics engineer is in the [review](review/README.md) folder: schematic PDFs, bills of materials, pinouts, mains-safety notes and the review questions.
 
 ## The three plans
 

@@ -151,7 +151,7 @@ Drawing: [flat patterns + coil](../assets/from-scratch-malt-pipe-pattern.svg).
 - **Pump relay (Q2):** BC337, base 470 Ω from D0 with a 10 kΩ pull-down. Collector to the K1 coil, D1 1N4007 flyback across the coil. The CLZ5S coil draws about 89 mA at 5 V.
 - **Buzzer (Q3):** BC337, base 1 kΩ from D8 with a 10 kΩ pull-down. DBX05 with D2 1N4007 flyback.
 - **DS18B20 (J4):** 3V3 / DATA / GND, with R1 4.7 kΩ from DATA to 3V3 on D3, as on the Brautomat board.
-- **MAX31865 (J5):** header for the breakout: 3V3, GND, SCLK D9, SDO D10, SDI D11, CS D13.
+- **MAX31865 (J5):** header for the breakout, pin order matches the module (power on the ends): **3V3, SCLK D9, SDO D10, SDI D11, CS D13, GND** (J5.1–J5.6).
 - **LED1:** 5 V present, through a 1 kΩ resistor.
 
 ### 4.3 Pin map (Brautomat32-compatible)
@@ -197,8 +197,8 @@ These tables are meant to be typed into a KiCad schematic. The footprints are su
 | LED1 | 3 mm green | `LED_THT:LED_D3.0mm` | LV |
 | J3 | Terminal 5.08 mm 2-way (SSR+, SSR−) | `TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal` | LV |
 | J4 | Terminal 3-way (3V3, DATA, GND) | 3.5 or 5.08 mm 3-way | LV |
-| J5 | 1×6 pin header for the MAX31865 | `Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical` | LV |
-| J6 | 1×4 header: D1, D2, 5V, GND (display, reserved) | `Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical` | LV |
+| J5 | 1×6 pin header for the MAX31865: 3V3, CLK, SDO, SDI, CS, GND | `Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical` | LV |
+| J6 | 1×4 header: 5V, TX (D1), RX (D2), GND (Nextion display, reserved) | `Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical` | LV |
 
 **Nets**
 
@@ -210,8 +210,8 @@ These tables are meant to be typed into a KiCad schematic. The footprints are su
 | PUMP_L_F2 | F2.2, K1.COM |
 | PUMP_L_SW | K1.NO, J2.1 |
 | (no connect) | K1.NC, J1.3, J2.3 |
-| +5V | U1.+VO, A1.5V, K1.COIL1, D1.K, J3.1, BZ1.+, D2.K, R9.1, J6.3 |
-| GND | U1.−VO, A1.GND, Q1.E, Q2.E, Q3.E, R6.2, R7.2, R8.2, J4.3, J5.2, LED1.K, J6.4 |
+| +5V | U1.+VO, A1.5V, K1.COIL1, D1.K, J3.1, BZ1.+, D2.K, R9.1, J6.1 |
+| GND | U1.−VO, A1.GND, Q1.E, Q2.E, Q3.E, R6.2, R7.2, R8.2, J4.3, J5.6, LED1.K, J6.4 |
 | +3V3 | A1.3V3, R1.1, J4.1, J5.1 |
 | OW_DATA | A1.D3, R1.2, J4.2 |
 | SSR_GPIO | A1.D5, R2.1 |
@@ -223,12 +223,12 @@ These tables are meant to be typed into a KiCad schematic. The footprints are su
 | BUZ_GPIO | A1.D8, R4.1 |
 | Q3_B | R4.2, R8.1, Q3.B |
 | BUZ_LO | Q3.C, BZ1.−, D2.A |
-| SPI_SCLK | A1.D9, J5.3 |
-| SPI_MISO | A1.D10, J5.4 |
-| SPI_MOSI | A1.D11, J5.5 |
-| SPI_CS0 | A1.D13, J5.6 |
+| SPI_SCLK | A1.D9, J5.2 |
+| SPI_MISO | A1.D10, J5.3 |
+| SPI_MOSI | A1.D11, J5.4 |
+| SPI_CS0 | A1.D13, J5.5 |
 | LED_A | R9.2, LED1.A |
-| UART_TX / UART_RX | A1.D1, J6.1 / A1.D2, J6.2 |
+| UART_TX / UART_RX | A1.D1, J6.2 / A1.D2, J6.3 |
 
 **PCB rules (rev 0 targets, to review):** 2 layers, 1.6 mm FR-4, 2 oz copper. Mains traces at least 2.5 mm wide (pump branch below 1 A). Routed slot under K1 and U1 at the zone boundary. No LV copper within 8 mm of mains copper on either layer. Mounting holes in the LV zone only, with nylon standoffs. No ground pour in the mains zone.
 
