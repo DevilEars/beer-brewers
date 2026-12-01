@@ -2,7 +2,7 @@
 
 ![status](https://img.shields.io/badge/status-research%20%26%20design-lightgrey) ![batch](https://img.shields.io/badge/batch-10--20%20L-E3A21A) ![mains](https://img.shields.io/badge/mains-230%20V%20%C2%B7%2016%20A%20%C2%B7%20%E2%89%A430%20mA-C53030) ![prices](https://img.shields.io/badge/prices-24%20Nov%202026-B8733A) ![licence](https://img.shields.io/badge/licence-MIT-2F855A)
 
-![Three DIY all-in-one plans](assets/hero-plans.svg)
+![Three DIY all-in-one plans](cad/previews/final_hero.png)
 
 This folder holds three ways to build a Grainfather-style **single-vessel recirculating mash** system for **10–20 L batches** in South Africa. All three run on one **SANS 164-1 16 A** socket at **230 V / 50 Hz**. They range from "buy the parts and plug them in" to "fabricate the vessel and design your own control board".
 
@@ -55,7 +55,8 @@ flowchart TD
 | [`lean/spec.md`](lean/spec.md) · [`bom.csv`](lean/bom.csv) · [`shopping-list.md`](lean/shopping-list.md) | Lean plan |
 | [`comfortable/spec.md`](comfortable/spec.md) · [`bom.csv`](comfortable/bom.csv) · [`shopping-list.md`](comfortable/shopping-list.md) | Comfortable plan (the first design brief, polished) |
 | [`from-scratch/spec.md`](from-scratch/spec.md) · [`bom.csv`](from-scratch/bom.csv) · [`shopping-list.md`](from-scratch/shopping-list.md) | From-scratch design: vessel, malt pipe, PCB, enclosure, test plan |
-| [`assets/`](assets/) | SVG drawings (render on GitHub): [hero](assets/hero-plans.svg), [lean layout](assets/lean-system.svg), [comfortable wiring](assets/comfortable-wiring.svg), [vessel exploded view](assets/from-scratch-vessel-exploded.svg), [flat patterns + coil](assets/from-scratch-malt-pipe-pattern.svg), [enclosure layout](assets/from-scratch-enclosure-layout.svg), [PCB block diagram](assets/from-scratch-pcb-block.svg) |
+| [`cad/previews/`](cad/previews/) | 3D renders (rev-0 draft): [hero](cad/previews/final_hero.png), [lean](cad/previews/final_lean.png), [comfortable](cad/previews/final_comfortable.png), [from-scratch exploded](cad/previews/final_fromscratch_exploded.png). Source and known flaws are in the [CAD README](cad/README.md). |
+| [`assets/`](assets/) | SVG drawings still used in the specs: [comfortable wiring](assets/comfortable-wiring.svg), [flat patterns + coil](assets/from-scratch-malt-pipe-pattern.svg), [enclosure layout](assets/from-scratch-enclosure-layout.svg), [PCB block diagram](assets/from-scratch-pcb-block.svg) |
 
 ## How prices are recorded
 

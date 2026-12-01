@@ -4,7 +4,7 @@
 
 [← All three plans](../README.md) · [Parts list (`bom.csv`)](bom.csv) · [Shopping list](shopping-list.md)
 
-![Lean plan system layout](../assets/lean-system.svg)
+![Lean plan](../cad/previews/final_lean.png)
 
 > **At a glance.** The cheapest and safest way to start. Use the DigiBoil's **own digital controller**, add the DigiMash malt pipe and a 6 W pump for recirculation, and bend a copper immersion chiller yourself. **Nobody opens the kettle's mains wiring.** You set each mash step by hand on the factory display. Brautomat32 can be added later by moving up to the comfortable plan.
 

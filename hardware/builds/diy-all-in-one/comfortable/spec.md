@@ -4,7 +4,7 @@
 
 [← All three plans](../README.md) · [Parts list (`bom.csv`)](bom.csv) · [Shopping list](shopping-list.md)
 
-![Comfortable plan wiring overview](../assets/comfortable-wiring.svg)
+![Comfortable plan](../cad/previews/final_comfortable.png)
 
 > **At a glance.** A 35 L DigiBoil kettle with a DigiMash malt pipe, a 25 W pump and a Red Reaper counterflow chiller, all run by **Brautomat32** on an ESP32 D1 Mini. A 40 A SSR switches the 2.4 kW element. Mash steps are automatic. The build needs a licensed electrician because it changes how the DigiBoil element is switched.
 
@@ -129,7 +129,9 @@ Docs also require a water test and AutoTune before a brew day ([Set up relay ket
 
 ## 7. Wiring block diagram
 
-Logical layout only. The drawing at the top of this page shows the same thing.
+Logical layout only. The wiring drawing and the mermaid diagram below show the same thing.
+
+![Comfortable plan wiring overview](../assets/comfortable-wiring.svg)
 
 ```mermaid
 flowchart TB

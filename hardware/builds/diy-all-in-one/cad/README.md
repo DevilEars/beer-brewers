@@ -2,7 +2,7 @@
 
 This is a first-pass set of 3D models, dimensioned drawings and KiCad schematics for the DIY all-in-one rig. Shapes are approximate. Do not treat these files as a manufacturing pack, and do not use them in place of the plan specs.
 
-The older SVG drawings in `../assets/` are unchanged. The from-scratch `spec.md` pinouts for J5 and J6 have been updated to match the reordered connectors on the KiCad schematic (see the [electronics engineer review pack](../review/README.md)).
+The plan pages use the 3D previews below rather than the old hero and layout SVGs. Wiring, flat-pattern, enclosure and PCB-block drawings remain in `../assets/`. The from-scratch `spec.md` pinouts for J5 and J6 have been updated to match the reordered connectors on the KiCad schematic (see the [electronics engineer review pack](../review/README.md)).
 
 ## Previews
 
