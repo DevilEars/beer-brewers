@@ -8,6 +8,8 @@ A small static web app (TypeScript + Vite, no backend) for creating and editing 
 - Calculated: OG, FG (from yeast attenuation), ABV, IBU (**Tinseth**, boil additions only) and SRM (**Morey**).
 - BeerXML is **not** supported in v1 (see [ADR 0001](../docs/adr/0001-recipe-format.md)).
 
+![Reference recipe and its calculated numbers](docs/screenshot-reference-recipe.png)
+
 ## Use
 
 ```
