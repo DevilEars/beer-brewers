@@ -7,7 +7,7 @@
 > [!CAUTION]
 > **This is a design to be reviewed. It is not validated hardware.** Nothing here has been built, measured, safety-tested or certified. The control PCB is a rev 0 concept: no board has been laid out, fabricated or powered. A licensed electrician must review the mains design and sign off the finished build before it is used. Anyone with electronics design experience is welcome to review it in a pull request.
 
-![From-scratch vessel exploded view](../assets/from-scratch-vessel-exploded.svg)
+![From-scratch exploded view](../cad/previews/final_fromscratch_exploded.png)
 
 > **At a glance.** Start from a plain 35 L stainless kettle. Punch one 32 mm hole for a 2.2 kW weldless element. Roll a malt pipe from perforated stainless sheet around a bought false bottom, and bend your own copper chiller. Then build a **custom ESP32 control PCB** that runs Brautomat32 with the same pin use as the official Brautomat board. You learn the most here and end up with the most open hardware, but it is also the most work and the most risk.
 
