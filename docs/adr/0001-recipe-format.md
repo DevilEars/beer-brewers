@@ -1,6 +1,6 @@
 # ADR 0001: Recipe interchange format
 
-- **Status:** Accepted
+- **Status:** Accepted (amended 2026-12-01: v1 is BeerJSON only)
 - **Date:** 2026-11-24
 - **Deciders:** De Villiers Neethling (repository owner), following the November 2026 landscape survey
 
@@ -18,13 +18,14 @@ Reinventing a third private format would make sharing with Brewtarget, Brewken, 
 ## Decision
 
 1. **BeerJSON is the native recipe format** for the beer-brewers recipe app (store, edit, and export).
-2. **BeerXML import is required** so existing recipes can be brought in from the many tools that still write BeerXML 1.0.
+2. **BeerXML import is a later add-on, not part of v1** *(amended 2026-12-01; originally "required")*. Version 1 of the app reads and writes BeerJSON only. BeerXML import (so existing recipes can be brought in from the many tools that still write BeerXML 1.0) will be added after v1 if it is needed.
 3. BeerXML export is optional and can be added later if needed for a specific downstream tool. It is not required for the first milestone.
 4. After import, calculated values (OG, IBU, colour, ABV) should be treated as estimates that this app may recompute. Interchange files do not guarantee identical numbers across programs.
 
 ## Consequences
 
 - The app should validate BeerJSON against the published schemas and record the format version it writes (follow the 3.x series unless a later survey says otherwise).
-- BeerXML import will have to map implicit units and thinner process fields into BeerJSON. Some detail (for example hop-stand temperature) may be incomplete and should be surfaced rather than silently invented.
-- We can share recipes with tools that already speak BeerJSON, and still accept files from BeerXML-only tools.
+- When BeerXML import is added later, it will have to map implicit units and thinner process fields into BeerJSON. Some detail (for example hop-stand temperature) may be incomplete and should be surfaced rather than silently invented.
+- Until then, v1 can share recipes only with tools that already speak BeerJSON; files from BeerXML-only tools must be converted first (the beerjson project ships a BeerXML-to-BeerJSON converter).
+- v1 validates every BeerJSON file it imports, and every file it exports, against the vendored official schema (`app/schema/beerjson/`).
 - See also the November 2026 survey: [`docs/research/landscape-2026-11.md`](../research/landscape-2026-11.md).

@@ -1,6 +1,6 @@
 # Recipe app
 
-**Status:** placeholder. No application code has been written yet.
+**Status:** superseded placeholder. The v1 app now lives in [`../../app/`](../../app/).
 
 This directory will hold the beer-brewers recipe app: create, edit, store, and share recipes.
 
@@ -8,7 +8,7 @@ This directory will hold the beer-brewers recipe app: create, edit, store, and s
 
 - Create and edit a recipe.
 - Estimate original gravity, IBU, colour, and ABV.
-- Use **BeerJSON as the native format**, with **BeerXML import** for compatibility.
+- Use **BeerJSON as the native format**. BeerXML import is a later add-on (ADR 0001, amended 2026-12-01).
 - Include a small set of sample recipes.
 
 The format decision is recorded in [`docs/adr/0001-recipe-format.md`](../../docs/adr/0001-recipe-format.md). Background on formats and existing software is in [`docs/research/landscape-2026-11.md`](../../docs/research/landscape-2026-11.md).
