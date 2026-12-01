@@ -20,10 +20,20 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { persist-credentials: false }
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
-        with: { node-version-file: .nvmrc, cache: npm }
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            app/package-lock.json
       - run: npm ci
-      - name: Fail on high/critical vulnerabilities
+      - name: Fail on high/critical vulnerabilities (root)
         run: npm audit --audit-level=high
+      - run: npm ci
+        working-directory: app
+      - name: Fail on high/critical vulnerabilities (app, includes devDependencies)
+        run: npm audit --audit-level=high
+        working-directory: app
 
   ci:
     runs-on: ubuntu-latest
@@ -33,9 +43,23 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { persist-credentials: false }
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
-        with: { node-version-file: .nvmrc, cache: npm }
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            app/package-lock.json
       - run: npm ci
       - run: npm run typecheck
       - run: npm test
-      # Add this step when the app has a build script:
-      # - run: npm run build
+      - run: npm ci
+        working-directory: app
+      - name: App typecheck
+        run: npm run typecheck
+        working-directory: app
+      - name: App tests (calculations + BeerJSON schema validation)
+        run: npm test
+        working-directory: app
+      - name: App build
+        run: npm run build
+        working-directory: app
