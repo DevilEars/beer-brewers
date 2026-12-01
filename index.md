@@ -2,6 +2,18 @@
 
 Open-source beer brewing software and a DIY hardware resource.
 
+[![Hero comparison of the lean, comfortable and from-scratch plans](images/cad/final_hero.png)](designs.html)
+
+*Rough rev-0 draft. [See all designs](designs.html).*
+
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="designs.html"><img src="images/cad/final_lean.png" alt="Lean plan"></a><br><em>Lean</em></td>
+    <td align="center" width="33%"><a href="designs.html"><img src="images/cad/final_comfortable.png" alt="Comfortable plan"></a><br><em>Comfortable</em></td>
+    <td align="center" width="33%"><a href="designs.html"><img src="images/cad/final_fromscratch_exploded.png" alt="From-scratch exploded view"></a><br><em>From scratch</em></td>
+  </tr>
+</table>
+
 - [Designs (rev-0 draft)](designs.html) — a first-pass gallery of CAD renders, drawings and schematics
 
 ## Welcome to GitHub Pages
