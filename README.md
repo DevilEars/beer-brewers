@@ -13,6 +13,10 @@ Keep brewing knowledge, recipes, and practical DIY build notes in one place that
 1. **Recipe app** — a tool for creating, storing, and sharing beer recipes. Native format is BeerJSON, with BeerXML import for compatibility. See the placeholder at [`apps/recipe-app/`](apps/recipe-app/) and the format decision in [`docs/adr/0001-recipe-format.md`](docs/adr/0001-recipe-format.md).
 2. **Open-source DIY hardware and software resource** — a curated catalogue of controllers, sensors, and mash-system builds (BIAB / RIMS / HERMS and similar), with licenses, activity notes, and South African sourcing where we have it. Start at [`hardware/README.md`](hardware/README.md). The first design brief is a DIY electric all-in-one system: [`hardware/builds/diy-all-in-one/`](hardware/builds/diy-all-in-one/).
 
+## Brewer club: Pota Óir
+
+Pota Óir is the club's brewing diary app: it logs brews, 1–5 tastings and a local club roster, and is 18+. It is an Expo app with local SQLite (no backend), themed around St Patrick's Day and original leprechaun-horror, and lives in its own public MIT repository rather than in this one. See the [craft-beer-club repository](https://github.com/DevilEars/craft-beer-club) and the [live proof of concept](https://devilears.github.io/craft-beer-club/).
+
 ## Status
 
 As of November 2026 this repository is in a **hygiene and research** stage:
